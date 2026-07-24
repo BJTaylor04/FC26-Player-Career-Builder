@@ -1,0 +1,320 @@
+Archetype,Section,Attribute,Group,Start,Tier,AP to 99
+Progressor,Defender,Agility,Movement and Dribbling,70,3,84
+Progressor,Defender,Balance,Movement and Dribbling,71,2,58
+Progressor,Defender,Reactions,Movement and Dribbling,70,3,84
+Progressor,Defender,Ball Control,Movement and Dribbling,65,2,64
+Progressor,Defender,Dribbling,Movement and Dribbling,65,2,64
+Progressor,Defender,Composure,Movement and Dribbling,65,1,44
+Progressor,Defender,Attacking Positioning,Shooting,52,3,102
+Progressor,Defender,Finishing,Shooting,50,3,104
+Progressor,Defender,Shot Power,Shooting,51,3,103
+Progressor,Defender,Long Shots,Shooting,60,3,94
+Progressor,Defender,Volleys,Shooting,50,3,104
+Progressor,Defender,Penalties,Shooting,57,3,97
+Progressor,Defender,Vision,Passing,70,2,59
+Progressor,Defender,Crossing,Passing,61,3,93
+Progressor,Defender,Free Kick Accuracy,Passing,60,3,94
+Progressor,Defender,Short Passing,Passing,70,2,59
+Progressor,Defender,Long Passing,Passing,70,1,39
+Progressor,Defender,Curve,Passing,61,3,93
+Progressor,Defender,Interceptions,Defending,70,2,59
+Progressor,Defender,Heading,Defending,66,2,63
+Progressor,Defender,Defensive Awareness,Defending,70,1,39
+Progressor,Defender,Standing Tackling,Defending,75,1,34
+Progressor,Defender,Slide Tackling,Defending,75,2,54
+Progressor,Defender,Acceleration,Pace,70,3,84
+Progressor,Defender,Sprint Speed,Pace,67,2,62
+Progressor,Defender,Jumping,Physical,70,2,59
+Progressor,Defender,Strength,Physical,70,2,59
+Progressor,Defender,Stamina,Physical,69,3,85
+Progressor,Defender,Aggression,Physical,69,2,60
+Boss,Defender,Agility,Movement and Dribbling,69,3,85
+Boss,Defender,Balance,Movement and Dribbling,70,2,59
+Boss,Defender,Reactions,Movement and Dribbling,70,3,84
+Boss,Defender,Ball Control,Movement and Dribbling,62,3,92
+Boss,Defender,Dribbling,Movement and Dribbling,61,3,93
+Boss,Defender,Composure,Movement and Dribbling,66,3,88
+Boss,Defender,Attacking Positioning,Shooting,52,3,102
+Boss,Defender,Finishing,Shooting,50,3,104
+Boss,Defender,Shot Power,Shooting,51,2,78
+Boss,Defender,Long Shots,Shooting,60,3,94
+Boss,Defender,Volleys,Shooting,50,3,104
+Boss,Defender,Penalties,Shooting,54,3,100
+Boss,Defender,Vision,Passing,70,3,84
+Boss,Defender,Crossing,Passing,61,3,93
+Boss,Defender,Free Kick Accuracy,Passing,60,3,94
+Boss,Defender,Short Passing,Passing,65,3,89
+Boss,Defender,Long Passing,Passing,60,3,94
+Boss,Defender,Curve,Passing,60,3,94
+Boss,Defender,Interceptions,Defending,70,2,59
+Boss,Defender,Heading,Defending,70,1,39
+Boss,Defender,Defensive Awareness,Defending,70,2,59
+Boss,Defender,Standing Tackling,Defending,75,2,54
+Boss,Defender,Slide Tackling,Defending,75,1,34
+Boss,Defender,Acceleration,Pace,71,3,83
+Boss,Defender,Sprint Speed,Pace,60,2,69
+Boss,Defender,Jumping,Physical,70,2,59
+Boss,Defender,Strength,Physical,75,1,34
+Boss,Defender,Stamina,Physical,70,3,84
+Boss,Defender,Aggression,Physical,70,1,39
+Engine,Defender,Agility,Movement and Dribbling,70,3,84
+Engine,Defender,Balance,Movement and Dribbling,69,3,85
+Engine,Defender,Reactions,Movement and Dribbling,70,3,84
+Engine,Defender,Ball Control,Movement and Dribbling,60,3,94
+Engine,Defender,Dribbling,Movement and Dribbling,62,3,92
+Engine,Defender,Composure,Movement and Dribbling,65,3,89
+Engine,Defender,Attacking Positioning,Shooting,53,3,101
+Engine,Defender,Finishing,Shooting,60,3,94
+Engine,Defender,Shot Power,Shooting,51,3,103
+Engine,Defender,Long Shots,Shooting,60,3,94
+Engine,Defender,Volleys,Shooting,50,3,104
+Engine,Defender,Penalties,Shooting,55,3,99
+Engine,Defender,Vision,Passing,70,3,84
+Engine,Defender,Crossing,Passing,60,3,94
+Engine,Defender,Free Kick Accuracy,Passing,60,3,94
+Engine,Defender,Short Passing,Passing,65,1,44
+Engine,Defender,Long Passing,Passing,60,3,94
+Engine,Defender,Curve,Passing,61,3,93
+Engine,Defender,Interceptions,Defending,70,1,39
+Engine,Defender,Heading,Defending,65,2,64
+Engine,Defender,Defensive Awareness,Defending,70,3,84
+Engine,Defender,Standing Tackling,Defending,75,1,34
+Engine,Defender,Slide Tackling,Defending,75,2,54
+Engine,Defender,Acceleration,Pace,70,3,84
+Engine,Defender,Sprint Speed,Pace,65,2,64
+Engine,Defender,Jumping,Physical,70,2,59
+Engine,Defender,Strength,Physical,70,3,84
+Engine,Defender,Stamina,Physical,75,1,34
+Engine,Defender,Aggression,Physical,71,3,83
+Marauder,Defender,Agility,Movement and Dribbling,71,3,83
+Marauder,Defender,Balance,Movement and Dribbling,70,3,84
+Marauder,Defender,Reactions,Movement and Dribbling,69,2,60
+Marauder,Defender,Ball Control,Movement and Dribbling,65,2,64
+Marauder,Defender,Dribbling,Movement and Dribbling,65,3,89
+Marauder,Defender,Composure,Movement and Dribbling,64,2,65
+Marauder,Defender,Attacking Positioning,Shooting,55,3,99
+Marauder,Defender,Finishing,Shooting,60,3,94
+Marauder,Defender,Shot Power,Shooting,51,3,103
+Marauder,Defender,Long Shots,Shooting,60,3,94
+Marauder,Defender,Volleys,Shooting,65,3,89
+Marauder,Defender,Penalties,Shooting,62,3,92
+Marauder,Defender,Vision,Passing,70,3,84
+Marauder,Defender,Crossing,Passing,65,1,44
+Marauder,Defender,Free Kick Accuracy,Passing,64,3,90
+Marauder,Defender,Short Passing,Passing,70,3,84
+Marauder,Defender,Long Passing,Passing,70,3,84
+Marauder,Defender,Curve,Passing,60,2,69
+Marauder,Defender,Interceptions,Defending,65,2,64
+Marauder,Defender,Heading,Defending,64,3,90
+Marauder,Defender,Defensive Awareness,Defending,70,2,59
+Marauder,Defender,Standing Tackling,Defending,70,3,84
+Marauder,Defender,Slide Tackling,Defending,70,1,39
+Marauder,Defender,Acceleration,Pace,69,2,60
+Marauder,Defender,Sprint Speed,Pace,66,1,43
+Marauder,Defender,Jumping,Physical,65,3,89
+Marauder,Defender,Strength,Physical,70,3,84
+Marauder,Defender,Stamina,Physical,70,1,39
+Marauder,Defender,Aggression,Physical,70,2,59
+Recycler,Midfielder,Agility,Movement and Dribbling,70,3,84
+Recycler,Midfielder,Balance,Movement and Dribbling,70,2,59
+Recycler,Midfielder,Reactions,Movement and Dribbling,70,3,84
+Recycler,Midfielder,Ball Control,Movement and Dribbling,70,3,84
+Recycler,Midfielder,Dribbling,Movement and Dribbling,65,3,89
+Recycler,Midfielder,Composure,Movement and Dribbling,66,2,63
+Recycler,Midfielder,Attacking Positioning,Shooting,65,2,64
+Recycler,Midfielder,Finishing,Shooting,60,3,94
+Recycler,Midfielder,Shot Power,Shooting,60,2,69
+Recycler,Midfielder,Long Shots,Shooting,65,1,44
+Recycler,Midfielder,Volleys,Shooting,65,3,89
+Recycler,Midfielder,Penalties,Shooting,63,3,91
+Recycler,Midfielder,Vision,Passing,65,2,64
+Recycler,Midfielder,Crossing,Passing,70,3,84
+Recycler,Midfielder,Free Kick Accuracy,Passing,67,3,87
+Recycler,Midfielder,Short Passing,Passing,75,3,78
+Recycler,Midfielder,Long Passing,Passing,75,2,54
+Recycler,Midfielder,Curve,Passing,65,3,89
+Recycler,Midfielder,Interceptions,Defending,60,1,49
+Recycler,Midfielder,Heading,Defending,65,3,89
+Recycler,Midfielder,Defensive Awareness,Defending,70,1,39
+Recycler,Midfielder,Standing Tackling,Defending,65,2,64
+Recycler,Midfielder,Slide Tackling,Defending,66,2,63
+Recycler,Midfielder,Acceleration,Pace,70,3,84
+Recycler,Midfielder,Sprint Speed,Pace,65,3,89
+Recycler,Midfielder,Jumping,Physical,64,3,90
+Recycler,Midfielder,Strength,Physical,65,1,44
+Recycler,Midfielder,Stamina,Physical,70,2,59
+Recycler,Midfielder,Aggression,Physical,65,2,64
+Maestro,Midfielder,Agility,Movement and Dribbling,69,2,60
+Maestro,Midfielder,Balance,Movement and Dribbling,69,2,60
+Maestro,Midfielder,Reactions,Movement and Dribbling,70,3,84
+Maestro,Midfielder,Ball Control,Movement and Dribbling,70,1,39
+Maestro,Midfielder,Dribbling,Movement and Dribbling,65,3,89
+Maestro,Midfielder,Composure,Movement and Dribbling,65,1,44
+Maestro,Midfielder,Attacking Positioning,Shooting,65,2,64
+Maestro,Midfielder,Finishing,Shooting,60,3,94
+Maestro,Midfielder,Shot Power,Shooting,65,3,89
+Maestro,Midfielder,Long Shots,Shooting,65,3,89
+Maestro,Midfielder,Volleys,Shooting,65,3,89
+Maestro,Midfielder,Penalties,Shooting,62,3,92
+Maestro,Midfielder,Vision,Passing,70,1,39
+Maestro,Midfielder,Crossing,Passing,65,2,64
+Maestro,Midfielder,Free Kick Accuracy,Passing,66,2,63
+Maestro,Midfielder,Short Passing,Passing,70,2,59
+Maestro,Midfielder,Long Passing,Passing,70,1,39
+Maestro,Midfielder,Curve,Passing,65,3,89
+Maestro,Midfielder,Interceptions,Defending,65,2,64
+Maestro,Midfielder,Heading,Defending,66,3,88
+Maestro,Midfielder,Defensive Awareness,Defending,70,3,84
+Maestro,Midfielder,Standing Tackling,Defending,65,2,64
+Maestro,Midfielder,Slide Tackling,Defending,65,3,89
+Maestro,Midfielder,Acceleration,Pace,71,3,83
+Maestro,Midfielder,Sprint Speed,Pace,70,3,84
+Maestro,Midfielder,Jumping,Physical,65,3,89
+Maestro,Midfielder,Strength,Physical,65,3,89
+Maestro,Midfielder,Stamina,Physical,70,3,84
+Maestro,Midfielder,Aggression,Physical,70,3,84
+Creator,Midfielder,Agility,Movement and Dribbling,70,2,59
+Creator,Midfielder,Balance,Movement and Dribbling,70,3,84
+Creator,Midfielder,Reactions,Movement and Dribbling,69,2,60
+Creator,Midfielder,Ball Control,Movement and Dribbling,70,2,59
+Creator,Midfielder,Dribbling,Movement and Dribbling,65,2,64
+Creator,Midfielder,Composure,Movement and Dribbling,66,2,63
+Creator,Midfielder,Attacking Positioning,Shooting,65,2,64
+Creator,Midfielder,Finishing,Shooting,65,3,89
+Creator,Midfielder,Shot Power,Shooting,66,2,63
+Creator,Midfielder,Long Shots,Shooting,65,1,44
+Creator,Midfielder,Volleys,Shooting,70,2,59
+Creator,Midfielder,Penalties,Shooting,67,2,62
+Creator,Midfielder,Vision,Passing,70,1,39
+Creator,Midfielder,Crossing,Passing,66,2,63
+Creator,Midfielder,Free Kick Accuracy,Passing,71,2,58
+Creator,Midfielder,Short Passing,Passing,75,1,34
+Creator,Midfielder,Long Passing,Passing,71,2,58
+Creator,Midfielder,Curve,Passing,65,1,44
+Creator,Midfielder,Interceptions,Defending,60,3,94
+Creator,Midfielder,Heading,Defending,65,3,89
+Creator,Midfielder,Defensive Awareness,Defending,65,3,89
+Creator,Midfielder,Standing Tackling,Defending,60,3,94
+Creator,Midfielder,Slide Tackling,Defending,61,3,93
+Creator,Midfielder,Acceleration,Pace,70,3,84
+Creator,Midfielder,Sprint Speed,Pace,75,3,78
+Creator,Midfielder,Jumping,Physical,66,3,88
+Creator,Midfielder,Strength,Physical,65,3,89
+Creator,Midfielder,Stamina,Physical,70,3,84
+Creator,Midfielder,Aggression,Physical,66,3,88
+Spark,Midfielder,Agility,Movement and Dribbling,70,1,39
+Spark,Midfielder,Balance,Movement and Dribbling,71,2,58
+Spark,Midfielder,Reactions,Movement and Dribbling,70,2,59
+Spark,Midfielder,Ball Control,Movement and Dribbling,70,1,39
+Spark,Midfielder,Dribbling,Movement and Dribbling,75,1,34
+Spark,Midfielder,Composure,Movement and Dribbling,64,2,65
+Spark,Midfielder,Attacking Positioning,Shooting,65,2,64
+Spark,Midfielder,Finishing,Shooting,60,3,94
+Spark,Midfielder,Shot Power,Shooting,70,3,84
+Spark,Midfielder,Long Shots,Shooting,66,3,88
+Spark,Midfielder,Volleys,Shooting,65,2,64
+Spark,Midfielder,Penalties,Shooting,66,2,63
+Spark,Midfielder,Vision,Passing,65,2,64
+Spark,Midfielder,Crossing,Passing,75,2,54
+Spark,Midfielder,Free Kick Accuracy,Passing,70,3,84
+Spark,Midfielder,Short Passing,Passing,70,2,59
+Spark,Midfielder,Long Passing,Passing,71,2,58
+Spark,Midfielder,Curve,Passing,70,2,59
+Spark,Midfielder,Interceptions,Defending,55,3,99
+Spark,Midfielder,Heading,Defending,64,3,90
+Spark,Midfielder,Defensive Awareness,Defending,65,3,89
+Spark,Midfielder,Standing Tackling,Defending,60,3,94
+Spark,Midfielder,Slide Tackling,Defending,61,3,93
+Spark,Midfielder,Acceleration,Pace,75,1,34
+Spark,Midfielder,Sprint Speed,Pace,69,2,60
+Spark,Midfielder,Jumping,Physical,65,3,89
+Spark,Midfielder,Strength,Physical,65,3,89
+Spark,Midfielder,Stamina,Physical,69,3,85
+Spark,Midfielder,Aggression,Physical,67,3,87
+Magician,Forward,Agility,Movement and Dribbling,70,2,59
+Magician,Forward,Balance,Movement and Dribbling,70,1,39
+Magician,Forward,Reactions,Movement and Dribbling,71,2,58
+Magician,Forward,Ball Control,Movement and Dribbling,75,2,54
+Magician,Forward,Dribbling,Movement and Dribbling,75,2,54
+Magician,Forward,Composure,Movement and Dribbling,65,2,64
+Magician,Forward,Attacking Positioning,Shooting,70,2,59
+Magician,Forward,Finishing,Shooting,70,1,39
+Magician,Forward,Shot Power,Shooting,74,2,55
+Magician,Forward,Long Shots,Shooting,75,3,78
+Magician,Forward,Volleys,Shooting,75,2,54
+Magician,Forward,Penalties,Shooting,70,2,59
+Magician,Forward,Vision,Passing,75,2,54
+Magician,Forward,Crossing,Passing,64,3,90
+Magician,Forward,Free Kick Accuracy,Passing,70,3,84
+Magician,Forward,Short Passing,Passing,65,2,64
+Magician,Forward,Long Passing,Passing,61,3,93
+Magician,Forward,Curve,Passing,74,1,35
+Magician,Forward,Interceptions,Defending,55,3,99
+Magician,Forward,Heading,Defending,70,3,84
+Magician,Forward,Defensive Awareness,Defending,50,3,104
+Magician,Forward,Standing Tackling,Defending,60,3,94
+Magician,Forward,Slide Tackling,Defending,60,3,94
+Magician,Forward,Acceleration,Pace,69,1,40
+Magician,Forward,Sprint Speed,Pace,70,3,84
+Magician,Forward,Jumping,Physical,66,3,88
+Magician,Forward,Strength,Physical,64,3,90
+Magician,Forward,Stamina,Physical,70,2,59
+Magician,Forward,Aggression,Physical,68,3,86
+Finisher,Forward,Agility,Movement and Dribbling,71,2,58
+Finisher,Forward,Balance,Movement and Dribbling,69,2,60
+Finisher,Forward,Reactions,Movement and Dribbling,70,1,39
+Finisher,Forward,Ball Control,Movement and Dribbling,72,2,57
+Finisher,Forward,Dribbling,Movement and Dribbling,71,2,58
+Finisher,Forward,Composure,Movement and Dribbling,65,1,44
+Finisher,Forward,Attacking Positioning,Shooting,71,2,58
+Finisher,Forward,Finishing,Shooting,75,1,34
+Finisher,Forward,Shot Power,Shooting,70,2,59
+Finisher,Forward,Long Shots,Shooting,70,3,84
+Finisher,Forward,Volleys,Shooting,75,1,34
+Finisher,Forward,Penalties,Shooting,74,2,55
+Finisher,Forward,Vision,Passing,65,3,89
+Finisher,Forward,Crossing,Passing,60,3,94
+Finisher,Forward,Free Kick Accuracy,Passing,70,3,84
+Finisher,Forward,Short Passing,Passing,65,2,64
+Finisher,Forward,Long Passing,Passing,60,3,94
+Finisher,Forward,Curve,Passing,75,2,54
+Finisher,Forward,Interceptions,Defending,55,3,99
+Finisher,Forward,Heading,Defending,70,2,59
+Finisher,Forward,Defensive Awareness,Defending,50,3,104
+Finisher,Forward,Standing Tackling,Defending,60,3,94
+Finisher,Forward,Slide Tackling,Defending,60,3,94
+Finisher,Forward,Acceleration,Pace,70,2,59
+Finisher,Forward,Sprint Speed,Pace,70,3,84
+Finisher,Forward,Jumping,Physical,64,3,90
+Finisher,Forward,Strength,Physical,66,2,63
+Finisher,Forward,Stamina,Physical,71,3,83
+Finisher,Forward,Aggression,Physical,67,3,87
+Target,Forward,Agility,Movement and Dribbling,70,3,84
+Target,Forward,Balance,Movement and Dribbling,70,2,59
+Target,Forward,Reactions,Movement and Dribbling,69,2,60
+Target,Forward,Ball Control,Movement and Dribbling,71,3,83
+Target,Forward,Dribbling,Movement and Dribbling,71,3,83
+Target,Forward,Composure,Movement and Dribbling,65,2,64
+Target,Forward,Attacking Positioning,Shooting,69,2,60
+Target,Forward,Finishing,Shooting,70,2,59
+Target,Forward,Shot Power,Shooting,74,1,35
+Target,Forward,Long Shots,Shooting,70,3,84
+Target,Forward,Volleys,Shooting,75,2,54
+Target,Forward,Penalties,Shooting,70,2,59
+Target,Forward,Vision,Passing,65,3,89
+Target,Forward,Crossing,Passing,60,3,94
+Target,Forward,Free Kick Accuracy,Passing,71,3,83
+Target,Forward,Short Passing,Passing,65,2,64
+Target,Forward,Long Passing,Passing,62,3,92
+Target,Forward,Curve,Passing,75,3,78
+Target,Forward,Interceptions,Defending,55,3,99
+Target,Forward,Heading,Defending,75,1,34
+Target,Forward,Defensive Awareness,Defending,50,3,104
+Target,Forward,Standing Tackling,Defending,60,3,94
+Target,Forward,Slide Tackling,Defending,60,3,94
+Target,Forward,Acceleration,Pace,71,3,83
+Target,Forward,Sprint Speed,Pace,71,3,83
+Target,Forward,Jumping,Physical,70,1,39
+Target,Forward,Strength,Physical,70,1,39
+Target,Forward,Stamina,Physical,70,3,84
+Target,Forward,Aggression,Physical,67,2,62

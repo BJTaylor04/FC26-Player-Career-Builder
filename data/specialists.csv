@@ -1,0 +1,34 @@
+Archetype,Specialization,Player Example,Spec Perk Name,Spec Perk Desc,Req1 Attribute,Req1 Value,Req2 Attribute,Req2 Value,Req3 Attribute,Req3 Value
+Progressor,Progressor+,Fernando Hierro,Wall Bounce,"Intercept in the def half for a short boost to Balance, Curve, Short Pass",Composure,90,Long Passing,90,Standing Tackling,92
+Progressor,Pioneer,Franz Beckenbauer,Unexpected Forward,"Dribble into the att third for a short boost to Ball Control, Composure, Dribbling",Dribbling,92,Short Passing,90,Defensive Awareness,90
+Progressor,Janitor,Rio Ferdinand,Last Player Back,"Be the last player back in the def half for a boost to acceleration, sliding tackle, and stand tackle",Acceleration,92,Agility,90,Slide Tackling,90
+Boss,Boss+,Nemanja Vidic,Physical Tackle Specialist,"Physical Tackle in the def third for a short boost to strength, vision, and aggression",Strength,90,Aggression,90,Slide Tackling,92
+Boss,Enforcer,Patrick Vieira,Old School,"Successful Slide Tackle in the middle third for a short boost to composure, slide tackle, and aggression",Vision,90,Ball Control,90,Short Passing,92
+Boss,Capitano,Paolo Maldini,Sweeper,"Be the last player back in the def half for a boost to Def Aware, Balance, and Interceptions",Sprint Speed,92,Defensive Awareness,90,Slide Tackling,90
+Engine,Engine+,Park Ji-Sung,Raider,"Enter the opponent's box from the middle for a short boost to Finishing, Shot Power, and Reactions",Stamina,92,Short Passing,90,Standing Tackling,90
+Engine,Everywhere,Javier Zanetti,Give and GOOO,"Do a pass and go in the middle third for short boost to Dribbling, Sprint Speed, and Agility",Aggression,90,Vision,92,Short Passing,90
+Engine,Gadget,Marcelo,Workhorse,"Get a boost to Strength, Aggression, Stand Tackle when your team loses the ball in the middle third",Agility,90,Balance,92,Dribbling,90
+Marauder,Marauder+,Cafu,On the Move,"Do a Pass and Go in the def half for a short boost to balance, acceleration, and reactions",Sprint Speed,90,Stamina,90,Crossing,92
+Marauder,Speedster,Lilian Thuram,Wing burner,"Knock-on past an opponent in the att wing to boost Accel, Agility, and Sprint Speed",Sprint Speed,92,Attacking Positioning,90,Curve,90
+Marauder,Athlete,Roberto Carlos,Wide Recovery,"Team loses ball while you are in the def wing, get a boost to Balance, Sprint Speed, and Ball Control",Strength,92,Aggression,90,Defensive Awareness,90
+Recycler,Recycler+,Michael Essien,Recycler+,"First-time driven passes in the def half receive a boost to Short Pass, Vision, Long Pass",Interceptions,92,Defensive Awareness,90,Long Shots,90
+Recycler,Driver,Yaya Toure,Heart,"Successful Stand Tackle in the def half boosts Aggression, Strength, Acceleration",Sprint Speed,90,Strength,90,Composure,92
+Recycler,Thief,Claude Makelele,Quick Fix,"Get a boost to Acceleration, Stand Tackle, Strength when your team loses the ball in the middle third",Interceptions,90,Defensive Awareness,90,Standing Tackling,92
+Maestro,Maestro+,Toni Kroos,Turn Over Specialist,"Successful Stand Tackle in the def half for a boost to Short Pass, Long Pass, Vision",Vision,92,Long Passing,90,Long Shots,90
+Maestro,Crasher,Frank Lampard,Box Crash,"Enter the opponent's box from the middle for a short boost to Finishing, Composure, Vision",Finishing,90,Heading,90,Volleys,92
+Maestro,Heartbeat,Pavel Nedved,Foot in and Run,"Successful Strong Stand Tackle in the def half for a boost to Acceleration, Reactions, Stamina",Stamina,90,Aggression,90,Standing Tackling,90
+Creator,Creator+,Andres Iniesta,Assistant,"Through passes in the opponent's half boost Finishing, Balance, Ball Control for your teammate",Vision,92,Short Passing,90,Long Shots,90
+Creator,Architect,David Beckham,Air Mail,"Crosses from the attacking wings receive a boost to Curve, Long Pass, and Crossing",Crossing,92,Free Kick Accuracy,90,Curve,90
+Creator,Sniper,Zinedine Zidane,Solo Shooter,"Shots after dribbling into the box from the middle receive a boost to Finishing, Shot Power, Reactions",Shot Power,92,Long Shots,90,Volleys,90
+Spark,Spark+,Luis Figo,Twinkle Toes,"Skill move past an opponent on the attacking wing to boost Agility, Acceleration, and Sprint Speed",Agility,90,Ball Control,92,Dribbling,90
+Spark,Joker,Eden Hazard,Selfless,"Skill move past an opponenet in the opponent's half to boost Short Pass, Curve, and Composure",Reactions,90,Attacking Positioning,90,Vision,90
+Spark,Ace,Jay-Jay Okocha,Stunning Shooter,"Skill move past an opponent in the attacking third to boost Curve, Finishing, Shot Power",Finishing,92,Heading,90,Volleys,90
+Magician,Magician+,Ronaldinho,"One, Two","Do a Pass and Go in the opponent's half for a short boost to Acceleration, Ball Control, Balance",Acceleration,92,Balance,90,Finishing,90
+Magician,Hotshot,Thierry Henry,Cut and Shoot,"Shoot after entering the box from the wing for a short boost to Finishing, Curve, Shot Power",Finishing,90,Long Shots,90,Curve,92
+Magician,Invader,Mia Hamm,Silver Platter,"Give your teammate a short boost to Composure, Finishing, Ball Control when receiving a pass in the box",Attacking Positioning,90,Vision,90,Short Passing,92
+Finisher,Finisher+,Alex Morgan,No Look Finisher,"Shoot with back to goal in the box to short boost Shot Power, Finishing, Balance",Composure,92,Finishing,90,Volleys,90
+Finisher,Presser,Carlos Tevez,Turnover Finisher,"Win possession in the attacking third to short boost Finishing, Composure, Curve",Stamina,92,Aggression,90,Defensive Awareness,90
+Finisher,Hunter,Birgit Prinz,First Time Finisher,"Take a first time shot in the box to gain a short boost to Shot Power, Balance, Composure",Reactions,90,Shot Power,92,Volleys,90
+Target,Target+,Zlatan Ibrahimovic,Line Breaker,"Receive a line-breaking pass in the attacking third for a boost to Dribbling, Balance, Composure",Strength,92,Heading,90,Shot Power,90
+Target,Roamer,Francesco Totti,Blind Passer,"Pass with back to goal in the attacking third for short boost to Finishing, Balance, Composure",Vision,90,Long Passing,90,Short Passing,92
+Target,Runner,Ronaldo,High Speed Shooter,"Shoot while at full sprint to boost Shot Power, Strength, Aggression",Acceleration,90,Sprint Speed,92,Attacking Positioning,90
