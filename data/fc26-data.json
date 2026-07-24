@@ -1,0 +1,3385 @@
+{
+  "meta": {
+    "game": "EA FC 26 Clubs",
+    "generatedFrom": "user-supplied CSVs, cleaned 2026-07-24",
+    "attributeMax": 99,
+    "apSoftCap": 1200,
+    "apSoftCapNote": "Not enforced by the app. Community estimate of the practical ceiling."
+  },
+  "dataConflicts": [
+    {
+      "id": "recycler_att_pos_tier",
+      "archetype": "recycler",
+      "attribute": "attacking_positioning",
+      "field": "tier",
+      "archetypesSheet": 2,
+      "costSheet": 3,
+      "usedInApp": 2,
+      "note": "The cost sheet is internally self-consistent (start 65 + tier 3 -> 89 AP to reach 99, which is the value it lists). The archetypes sheet says tier 2, which would imply 64 AP. Defaulting to the archetypes sheet because it is the newer file. UNVERIFIED \u2014 see OPEN_QUESTIONS.md #0."
+    },
+    {
+      "id": "marauder_curve_start",
+      "archetype": "marauder",
+      "attribute": "curve",
+      "field": "start",
+      "archetypesSheet": 60,
+      "costSheet": 65,
+      "usedInApp": 60,
+      "note": "The cost sheet is internally self-consistent (start 65 + tier 2 -> 64 AP to reach 99, which is the value it lists). The archetypes sheet says start 60, which would imply 69 AP. Defaulting to the archetypes sheet because it is the newer file. UNVERIFIED \u2014 see OPEN_QUESTIONS.md #0."
+    }
+  ],
+  "personalities": [
+    "Heartbeat",
+    "Virtuoso",
+    "Maverick"
+  ],
+  "personalityAbbrev": {
+    "Heartbeat": "HB",
+    "Virtuoso": "V",
+    "Maverick": "M"
+  },
+  "maxPlaystyles": 7,
+  "attributeGroups": [
+    "Movement and Dribbling",
+    "Shooting",
+    "Passing",
+    "Defending",
+    "Pace",
+    "Physical"
+  ],
+  "attributes": [
+    {
+      "id": "agility",
+      "name": "Agility",
+      "group": "Movement and Dribbling",
+      "groupOrder": 0,
+      "orderInGroup": 0
+    },
+    {
+      "id": "balance",
+      "name": "Balance",
+      "group": "Movement and Dribbling",
+      "groupOrder": 0,
+      "orderInGroup": 1
+    },
+    {
+      "id": "reactions",
+      "name": "Reactions",
+      "group": "Movement and Dribbling",
+      "groupOrder": 0,
+      "orderInGroup": 2
+    },
+    {
+      "id": "ball_control",
+      "name": "Ball Control",
+      "group": "Movement and Dribbling",
+      "groupOrder": 0,
+      "orderInGroup": 3
+    },
+    {
+      "id": "dribbling",
+      "name": "Dribbling",
+      "group": "Movement and Dribbling",
+      "groupOrder": 0,
+      "orderInGroup": 4
+    },
+    {
+      "id": "composure",
+      "name": "Composure",
+      "group": "Movement and Dribbling",
+      "groupOrder": 0,
+      "orderInGroup": 5
+    },
+    {
+      "id": "attacking_positioning",
+      "name": "Attacking Positioning",
+      "group": "Shooting",
+      "groupOrder": 1,
+      "orderInGroup": 0
+    },
+    {
+      "id": "finishing",
+      "name": "Finishing",
+      "group": "Shooting",
+      "groupOrder": 1,
+      "orderInGroup": 1
+    },
+    {
+      "id": "shot_power",
+      "name": "Shot Power",
+      "group": "Shooting",
+      "groupOrder": 1,
+      "orderInGroup": 2
+    },
+    {
+      "id": "long_shots",
+      "name": "Long Shots",
+      "group": "Shooting",
+      "groupOrder": 1,
+      "orderInGroup": 3
+    },
+    {
+      "id": "volleys",
+      "name": "Volleys",
+      "group": "Shooting",
+      "groupOrder": 1,
+      "orderInGroup": 4
+    },
+    {
+      "id": "penalties",
+      "name": "Penalties",
+      "group": "Shooting",
+      "groupOrder": 1,
+      "orderInGroup": 5
+    },
+    {
+      "id": "vision",
+      "name": "Vision",
+      "group": "Passing",
+      "groupOrder": 2,
+      "orderInGroup": 0
+    },
+    {
+      "id": "crossing",
+      "name": "Crossing",
+      "group": "Passing",
+      "groupOrder": 2,
+      "orderInGroup": 1
+    },
+    {
+      "id": "free_kick_accuracy",
+      "name": "Free Kick Accuracy",
+      "group": "Passing",
+      "groupOrder": 2,
+      "orderInGroup": 2
+    },
+    {
+      "id": "short_passing",
+      "name": "Short Passing",
+      "group": "Passing",
+      "groupOrder": 2,
+      "orderInGroup": 3
+    },
+    {
+      "id": "long_passing",
+      "name": "Long Passing",
+      "group": "Passing",
+      "groupOrder": 2,
+      "orderInGroup": 4
+    },
+    {
+      "id": "curve",
+      "name": "Curve",
+      "group": "Passing",
+      "groupOrder": 2,
+      "orderInGroup": 5
+    },
+    {
+      "id": "interceptions",
+      "name": "Interceptions",
+      "group": "Defending",
+      "groupOrder": 3,
+      "orderInGroup": 0
+    },
+    {
+      "id": "heading",
+      "name": "Heading",
+      "group": "Defending",
+      "groupOrder": 3,
+      "orderInGroup": 1
+    },
+    {
+      "id": "defensive_awareness",
+      "name": "Defensive Awareness",
+      "group": "Defending",
+      "groupOrder": 3,
+      "orderInGroup": 2
+    },
+    {
+      "id": "standing_tackling",
+      "name": "Standing Tackling",
+      "group": "Defending",
+      "groupOrder": 3,
+      "orderInGroup": 3
+    },
+    {
+      "id": "slide_tackling",
+      "name": "Slide Tackling",
+      "group": "Defending",
+      "groupOrder": 3,
+      "orderInGroup": 4
+    },
+    {
+      "id": "acceleration",
+      "name": "Acceleration",
+      "group": "Pace",
+      "groupOrder": 4,
+      "orderInGroup": 0
+    },
+    {
+      "id": "sprint_speed",
+      "name": "Sprint Speed",
+      "group": "Pace",
+      "groupOrder": 4,
+      "orderInGroup": 1
+    },
+    {
+      "id": "jumping",
+      "name": "Jumping",
+      "group": "Physical",
+      "groupOrder": 5,
+      "orderInGroup": 0
+    },
+    {
+      "id": "strength",
+      "name": "Strength",
+      "group": "Physical",
+      "groupOrder": 5,
+      "orderInGroup": 1
+    },
+    {
+      "id": "stamina",
+      "name": "Stamina",
+      "group": "Physical",
+      "groupOrder": 5,
+      "orderInGroup": 2
+    },
+    {
+      "id": "aggression",
+      "name": "Aggression",
+      "group": "Physical",
+      "groupOrder": 5,
+      "orderInGroup": 3
+    }
+  ],
+  "costTiers": {
+    "1": {
+      "label": "Key",
+      "color": "green",
+      "bands": [
+        [
+          89,
+          1
+        ],
+        [
+          99,
+          2
+        ]
+      ]
+    },
+    "2": {
+      "label": "Tier 2",
+      "color": "yellow",
+      "bands": [
+        [
+          79,
+          1
+        ],
+        [
+          89,
+          2
+        ],
+        [
+          99,
+          3
+        ]
+      ]
+    },
+    "3": {
+      "label": "Tier 3",
+      "color": "red",
+      "bands": [
+        [
+          74,
+          1
+        ],
+        [
+          79,
+          2
+        ],
+        [
+          89,
+          3
+        ],
+        [
+          99,
+          4
+        ]
+      ]
+    }
+  },
+  "skillMoveCosts": {
+    "3": 15,
+    "4": 20,
+    "5": 30
+  },
+  "weakFootCosts": {
+    "3": 20,
+    "4": 30,
+    "5": 40
+  },
+  "archetypes": [
+    {
+      "id": "progressor",
+      "name": "Progressor",
+      "section": "Defender",
+      "order": 0,
+      "keyAttributes": [
+        "composure",
+        "long_passing",
+        "defensive_awareness",
+        "standing_tackling"
+      ],
+      "sigPerkLvl10": {
+        "name": "Restarter",
+        "description": "Successful Stand Tackle in def. half boosts Long Pass, Short Pass, Vision"
+      },
+      "sigPerkLvl25": {
+        "name": "GK's Favorite",
+        "description": "Receive a pass from the GK in the def third to boost Long Pass, Short Pass, and Vision"
+      },
+      "favorablePersonalities": [
+        "Heartbeat"
+      ],
+      "recommendedRoles": [
+        "Defender",
+        "Ball Playing Defender"
+      ],
+      "height": {
+        "min": 70,
+        "max": 77,
+        "unit": "in"
+      },
+      "weight": {
+        "min": 132,
+        "max": 220,
+        "unit": "lb"
+      },
+      "skillMoves": {
+        "start": 2,
+        "cap": 4
+      },
+      "weakFoot": {
+        "start": 2,
+        "cap": 4
+      },
+      "attributes": {
+        "agility": {
+          "start": 70,
+          "tier": 3
+        },
+        "balance": {
+          "start": 71,
+          "tier": 2
+        },
+        "reactions": {
+          "start": 70,
+          "tier": 3
+        },
+        "ball_control": {
+          "start": 65,
+          "tier": 2
+        },
+        "dribbling": {
+          "start": 65,
+          "tier": 2
+        },
+        "composure": {
+          "start": 65,
+          "tier": 1
+        },
+        "attacking_positioning": {
+          "start": 52,
+          "tier": 3
+        },
+        "finishing": {
+          "start": 50,
+          "tier": 3
+        },
+        "shot_power": {
+          "start": 51,
+          "tier": 3
+        },
+        "long_shots": {
+          "start": 60,
+          "tier": 3
+        },
+        "volleys": {
+          "start": 50,
+          "tier": 3
+        },
+        "penalties": {
+          "start": 57,
+          "tier": 3
+        },
+        "vision": {
+          "start": 70,
+          "tier": 2
+        },
+        "crossing": {
+          "start": 61,
+          "tier": 3
+        },
+        "free_kick_accuracy": {
+          "start": 60,
+          "tier": 3
+        },
+        "short_passing": {
+          "start": 70,
+          "tier": 2
+        },
+        "long_passing": {
+          "start": 70,
+          "tier": 1
+        },
+        "curve": {
+          "start": 61,
+          "tier": 3
+        },
+        "interceptions": {
+          "start": 70,
+          "tier": 2
+        },
+        "heading": {
+          "start": 66,
+          "tier": 2
+        },
+        "defensive_awareness": {
+          "start": 70,
+          "tier": 1
+        },
+        "standing_tackling": {
+          "start": 75,
+          "tier": 1
+        },
+        "slide_tackling": {
+          "start": 75,
+          "tier": 2
+        },
+        "acceleration": {
+          "start": 70,
+          "tier": 3
+        },
+        "sprint_speed": {
+          "start": 67,
+          "tier": 2
+        },
+        "jumping": {
+          "start": 70,
+          "tier": 2
+        },
+        "strength": {
+          "start": 70,
+          "tier": 2
+        },
+        "stamina": {
+          "start": 69,
+          "tier": 3
+        },
+        "aggression": {
+          "start": 69,
+          "tier": 2
+        }
+      }
+    },
+    {
+      "id": "boss",
+      "name": "Boss",
+      "section": "Defender",
+      "order": 1,
+      "keyAttributes": [
+        "heading",
+        "slide_tackling",
+        "strength",
+        "aggression"
+      ],
+      "sigPerkLvl10": {
+        "name": "Shuffler",
+        "description": "Jockey near dribbler in the def half to boost Aggression, Balance, and Reactions"
+      },
+      "sigPerkLvl25": {
+        "name": "Box Controller",
+        "description": "Clear the ball from the def box for a short boost to heading, jumping, and reactions"
+      },
+      "favorablePersonalities": [
+        "Maverick",
+        "Heartbeat"
+      ],
+      "recommendedRoles": [
+        "Stopper",
+        "Ball Playing Defender"
+      ],
+      "height": {
+        "min": 71,
+        "max": 77,
+        "unit": "in"
+      },
+      "weight": {
+        "min": 132,
+        "max": 220,
+        "unit": "lb"
+      },
+      "skillMoves": {
+        "start": 2,
+        "cap": 3
+      },
+      "weakFoot": {
+        "start": 2,
+        "cap": 4
+      },
+      "attributes": {
+        "agility": {
+          "start": 69,
+          "tier": 3
+        },
+        "balance": {
+          "start": 70,
+          "tier": 2
+        },
+        "reactions": {
+          "start": 70,
+          "tier": 3
+        },
+        "ball_control": {
+          "start": 62,
+          "tier": 3
+        },
+        "dribbling": {
+          "start": 61,
+          "tier": 3
+        },
+        "composure": {
+          "start": 66,
+          "tier": 3
+        },
+        "attacking_positioning": {
+          "start": 52,
+          "tier": 3
+        },
+        "finishing": {
+          "start": 50,
+          "tier": 3
+        },
+        "shot_power": {
+          "start": 51,
+          "tier": 2
+        },
+        "long_shots": {
+          "start": 60,
+          "tier": 3
+        },
+        "volleys": {
+          "start": 50,
+          "tier": 3
+        },
+        "penalties": {
+          "start": 54,
+          "tier": 3
+        },
+        "vision": {
+          "start": 70,
+          "tier": 3
+        },
+        "crossing": {
+          "start": 61,
+          "tier": 3
+        },
+        "free_kick_accuracy": {
+          "start": 60,
+          "tier": 3
+        },
+        "short_passing": {
+          "start": 65,
+          "tier": 3
+        },
+        "long_passing": {
+          "start": 60,
+          "tier": 3
+        },
+        "curve": {
+          "start": 60,
+          "tier": 3
+        },
+        "interceptions": {
+          "start": 70,
+          "tier": 2
+        },
+        "heading": {
+          "start": 70,
+          "tier": 1
+        },
+        "defensive_awareness": {
+          "start": 70,
+          "tier": 2
+        },
+        "standing_tackling": {
+          "start": 75,
+          "tier": 2
+        },
+        "slide_tackling": {
+          "start": 75,
+          "tier": 1
+        },
+        "acceleration": {
+          "start": 71,
+          "tier": 3
+        },
+        "sprint_speed": {
+          "start": 60,
+          "tier": 2
+        },
+        "jumping": {
+          "start": 70,
+          "tier": 2
+        },
+        "strength": {
+          "start": 75,
+          "tier": 1
+        },
+        "stamina": {
+          "start": 70,
+          "tier": 3
+        },
+        "aggression": {
+          "start": 70,
+          "tier": 1
+        }
+      }
+    },
+    {
+      "id": "engine",
+      "name": "Engine",
+      "section": "Defender",
+      "order": 2,
+      "keyAttributes": [
+        "short_passing",
+        "interceptions",
+        "standing_tackling",
+        "stamina"
+      ],
+      "sigPerkLvl10": {
+        "name": "Tracker",
+        "description": "Jockey near a dribbler in the def half to boost Interceptions, Reactions, and Ball Control"
+      },
+      "sigPerkLvl25": {
+        "name": "Presser",
+        "description": "Win the ball in the def half for short boost to Short Pass, Vision, and Balance"
+      },
+      "favorablePersonalities": [
+        "Heartbeat",
+        "Virtuoso"
+      ],
+      "recommendedRoles": [
+        "Attacking Wingback",
+        "Stopper"
+      ],
+      "height": {
+        "min": 66,
+        "max": 74,
+        "unit": "in"
+      },
+      "weight": {
+        "min": 132,
+        "max": 220,
+        "unit": "lb"
+      },
+      "skillMoves": {
+        "start": 2,
+        "cap": 4
+      },
+      "weakFoot": {
+        "start": 2,
+        "cap": 5
+      },
+      "attributes": {
+        "agility": {
+          "start": 70,
+          "tier": 3
+        },
+        "balance": {
+          "start": 69,
+          "tier": 3
+        },
+        "reactions": {
+          "start": 70,
+          "tier": 3
+        },
+        "ball_control": {
+          "start": 60,
+          "tier": 3
+        },
+        "dribbling": {
+          "start": 62,
+          "tier": 3
+        },
+        "composure": {
+          "start": 65,
+          "tier": 3
+        },
+        "attacking_positioning": {
+          "start": 53,
+          "tier": 3
+        },
+        "finishing": {
+          "start": 60,
+          "tier": 3
+        },
+        "shot_power": {
+          "start": 51,
+          "tier": 3
+        },
+        "long_shots": {
+          "start": 60,
+          "tier": 3
+        },
+        "volleys": {
+          "start": 50,
+          "tier": 3
+        },
+        "penalties": {
+          "start": 55,
+          "tier": 3
+        },
+        "vision": {
+          "start": 70,
+          "tier": 3
+        },
+        "crossing": {
+          "start": 60,
+          "tier": 3
+        },
+        "free_kick_accuracy": {
+          "start": 60,
+          "tier": 3
+        },
+        "short_passing": {
+          "start": 65,
+          "tier": 1
+        },
+        "long_passing": {
+          "start": 60,
+          "tier": 3
+        },
+        "curve": {
+          "start": 61,
+          "tier": 3
+        },
+        "interceptions": {
+          "start": 70,
+          "tier": 1
+        },
+        "heading": {
+          "start": 65,
+          "tier": 2
+        },
+        "defensive_awareness": {
+          "start": 70,
+          "tier": 3
+        },
+        "standing_tackling": {
+          "start": 75,
+          "tier": 1
+        },
+        "slide_tackling": {
+          "start": 75,
+          "tier": 2
+        },
+        "acceleration": {
+          "start": 70,
+          "tier": 3
+        },
+        "sprint_speed": {
+          "start": 65,
+          "tier": 2
+        },
+        "jumping": {
+          "start": 70,
+          "tier": 2
+        },
+        "strength": {
+          "start": 70,
+          "tier": 3
+        },
+        "stamina": {
+          "start": 75,
+          "tier": 1
+        },
+        "aggression": {
+          "start": 71,
+          "tier": 3
+        }
+      }
+    },
+    {
+      "id": "marauder",
+      "name": "Marauder",
+      "section": "Defender",
+      "order": 3,
+      "keyAttributes": [
+        "crossing",
+        "slide_tackling",
+        "sprint_speed",
+        "stamina"
+      ],
+      "sigPerkLvl10": {
+        "name": "High Speed Crosser",
+        "description": "Crosses while at full sprint on the att wing receive a boost to agility, crossing, and curve"
+      },
+      "sigPerkLvl25": {
+        "name": "Tackle and run",
+        "description": "Successful Stand Tackle on the def wing for a boost to Accel, Agility, and Sprint Speed"
+      },
+      "favorablePersonalities": [
+        "Maverick",
+        "Virtuoso"
+      ],
+      "recommendedRoles": [
+        "Ball Playing Defender",
+        "Centre-Half"
+      ],
+      "height": {
+        "min": 66,
+        "max": 74,
+        "unit": "in"
+      },
+      "weight": {
+        "min": 132,
+        "max": 220,
+        "unit": "lb"
+      },
+      "skillMoves": {
+        "start": 2,
+        "cap": 5
+      },
+      "weakFoot": {
+        "start": 2,
+        "cap": 5
+      },
+      "attributes": {
+        "agility": {
+          "start": 71,
+          "tier": 3
+        },
+        "balance": {
+          "start": 70,
+          "tier": 3
+        },
+        "reactions": {
+          "start": 69,
+          "tier": 2
+        },
+        "ball_control": {
+          "start": 65,
+          "tier": 2
+        },
+        "dribbling": {
+          "start": 65,
+          "tier": 3
+        },
+        "composure": {
+          "start": 64,
+          "tier": 2
+        },
+        "attacking_positioning": {
+          "start": 55,
+          "tier": 3
+        },
+        "finishing": {
+          "start": 60,
+          "tier": 3
+        },
+        "shot_power": {
+          "start": 51,
+          "tier": 3
+        },
+        "long_shots": {
+          "start": 60,
+          "tier": 3
+        },
+        "volleys": {
+          "start": 65,
+          "tier": 3
+        },
+        "penalties": {
+          "start": 62,
+          "tier": 3
+        },
+        "vision": {
+          "start": 70,
+          "tier": 3
+        },
+        "crossing": {
+          "start": 65,
+          "tier": 1
+        },
+        "free_kick_accuracy": {
+          "start": 64,
+          "tier": 3
+        },
+        "short_passing": {
+          "start": 70,
+          "tier": 3
+        },
+        "long_passing": {
+          "start": 70,
+          "tier": 3
+        },
+        "curve": {
+          "start": 60,
+          "tier": 2
+        },
+        "interceptions": {
+          "start": 65,
+          "tier": 2
+        },
+        "heading": {
+          "start": 64,
+          "tier": 3
+        },
+        "defensive_awareness": {
+          "start": 70,
+          "tier": 2
+        },
+        "standing_tackling": {
+          "start": 70,
+          "tier": 3
+        },
+        "slide_tackling": {
+          "start": 70,
+          "tier": 1
+        },
+        "acceleration": {
+          "start": 69,
+          "tier": 2
+        },
+        "sprint_speed": {
+          "start": 66,
+          "tier": 1
+        },
+        "jumping": {
+          "start": 65,
+          "tier": 3
+        },
+        "strength": {
+          "start": 70,
+          "tier": 3
+        },
+        "stamina": {
+          "start": 70,
+          "tier": 1
+        },
+        "aggression": {
+          "start": 70,
+          "tier": 2
+        }
+      }
+    },
+    {
+      "id": "recycler",
+      "name": "Recycler",
+      "section": "Midfielder",
+      "order": 4,
+      "keyAttributes": [
+        "long_shots",
+        "interceptions",
+        "defensive_awareness",
+        "strength"
+      ],
+      "sigPerkLvl10": {
+        "name": "Press and Pass",
+        "description": "Win the ball in the def half to gain short boost to Short Pass, Reactions, Vision"
+      },
+      "sigPerkLvl25": {
+        "name": "Physical Passer",
+        "description": "Shield the ball from an opp in the def half to boost Balance, Short Pass, and Aggression"
+      },
+      "favorablePersonalities": [
+        "Maverick",
+        "Virtuoso"
+      ],
+      "recommendedRoles": [
+        "Deep Lying Playmaker",
+        "Half-Winger",
+        "Box-to-Box",
+        "Advanced Forward"
+      ],
+      "height": {
+        "min": 68,
+        "max": 76,
+        "unit": "in"
+      },
+      "weight": {
+        "min": 132,
+        "max": 220,
+        "unit": "lb"
+      },
+      "skillMoves": {
+        "start": 2,
+        "cap": 4
+      },
+      "weakFoot": {
+        "start": 2,
+        "cap": 5
+      },
+      "attributes": {
+        "agility": {
+          "start": 70,
+          "tier": 3
+        },
+        "balance": {
+          "start": 70,
+          "tier": 2
+        },
+        "reactions": {
+          "start": 70,
+          "tier": 3
+        },
+        "ball_control": {
+          "start": 70,
+          "tier": 3
+        },
+        "dribbling": {
+          "start": 65,
+          "tier": 3
+        },
+        "composure": {
+          "start": 66,
+          "tier": 2
+        },
+        "attacking_positioning": {
+          "start": 65,
+          "tier": 2
+        },
+        "finishing": {
+          "start": 60,
+          "tier": 3
+        },
+        "shot_power": {
+          "start": 60,
+          "tier": 2
+        },
+        "long_shots": {
+          "start": 65,
+          "tier": 1
+        },
+        "volleys": {
+          "start": 65,
+          "tier": 3
+        },
+        "penalties": {
+          "start": 63,
+          "tier": 3
+        },
+        "vision": {
+          "start": 65,
+          "tier": 2
+        },
+        "crossing": {
+          "start": 70,
+          "tier": 3
+        },
+        "free_kick_accuracy": {
+          "start": 67,
+          "tier": 3
+        },
+        "short_passing": {
+          "start": 75,
+          "tier": 3
+        },
+        "long_passing": {
+          "start": 75,
+          "tier": 2
+        },
+        "curve": {
+          "start": 65,
+          "tier": 3
+        },
+        "interceptions": {
+          "start": 60,
+          "tier": 1
+        },
+        "heading": {
+          "start": 65,
+          "tier": 3
+        },
+        "defensive_awareness": {
+          "start": 70,
+          "tier": 1
+        },
+        "standing_tackling": {
+          "start": 65,
+          "tier": 2
+        },
+        "slide_tackling": {
+          "start": 66,
+          "tier": 2
+        },
+        "acceleration": {
+          "start": 70,
+          "tier": 3
+        },
+        "sprint_speed": {
+          "start": 65,
+          "tier": 3
+        },
+        "jumping": {
+          "start": 64,
+          "tier": 3
+        },
+        "strength": {
+          "start": 65,
+          "tier": 1
+        },
+        "stamina": {
+          "start": 70,
+          "tier": 2
+        },
+        "aggression": {
+          "start": 65,
+          "tier": 2
+        }
+      }
+    },
+    {
+      "id": "maestro",
+      "name": "Maestro",
+      "section": "Midfielder",
+      "order": 5,
+      "keyAttributes": [
+        "ball_control",
+        "composure",
+        "vision",
+        "long_passing"
+      ],
+      "sigPerkLvl10": {
+        "name": "Fly Trap",
+        "description": "Shield after an interception in the middle third for a boost to Strength, Balance, Ball Control"
+      },
+      "sigPerkLvl25": {
+        "name": "Eagle Eyes",
+        "description": "Receive a pass in the def half for a short boost to Long Pass, Vision, Ball Control"
+      },
+      "favorablePersonalities": [
+        "Heartbeat"
+      ],
+      "recommendedRoles": [
+        "Centre-Half",
+        "Plyamaker"
+      ],
+      "height": {
+        "min": 64,
+        "max": 74,
+        "unit": "in"
+      },
+      "weight": {
+        "min": 132,
+        "max": 220,
+        "unit": "lb"
+      },
+      "skillMoves": {
+        "start": 2,
+        "cap": 5
+      },
+      "weakFoot": {
+        "start": 3,
+        "cap": 5
+      },
+      "attributes": {
+        "agility": {
+          "start": 69,
+          "tier": 2
+        },
+        "balance": {
+          "start": 69,
+          "tier": 2
+        },
+        "reactions": {
+          "start": 70,
+          "tier": 3
+        },
+        "ball_control": {
+          "start": 70,
+          "tier": 1
+        },
+        "dribbling": {
+          "start": 65,
+          "tier": 3
+        },
+        "composure": {
+          "start": 65,
+          "tier": 1
+        },
+        "attacking_positioning": {
+          "start": 65,
+          "tier": 2
+        },
+        "finishing": {
+          "start": 60,
+          "tier": 3
+        },
+        "shot_power": {
+          "start": 65,
+          "tier": 3
+        },
+        "long_shots": {
+          "start": 65,
+          "tier": 3
+        },
+        "volleys": {
+          "start": 65,
+          "tier": 3
+        },
+        "penalties": {
+          "start": 62,
+          "tier": 3
+        },
+        "vision": {
+          "start": 70,
+          "tier": 1
+        },
+        "crossing": {
+          "start": 65,
+          "tier": 2
+        },
+        "free_kick_accuracy": {
+          "start": 66,
+          "tier": 2
+        },
+        "short_passing": {
+          "start": 70,
+          "tier": 2
+        },
+        "long_passing": {
+          "start": 70,
+          "tier": 1
+        },
+        "curve": {
+          "start": 65,
+          "tier": 3
+        },
+        "interceptions": {
+          "start": 65,
+          "tier": 2
+        },
+        "heading": {
+          "start": 66,
+          "tier": 3
+        },
+        "defensive_awareness": {
+          "start": 70,
+          "tier": 3
+        },
+        "standing_tackling": {
+          "start": 65,
+          "tier": 2
+        },
+        "slide_tackling": {
+          "start": 65,
+          "tier": 3
+        },
+        "acceleration": {
+          "start": 71,
+          "tier": 3
+        },
+        "sprint_speed": {
+          "start": 70,
+          "tier": 3
+        },
+        "jumping": {
+          "start": 65,
+          "tier": 3
+        },
+        "strength": {
+          "start": 65,
+          "tier": 3
+        },
+        "stamina": {
+          "start": 70,
+          "tier": 3
+        },
+        "aggression": {
+          "start": 70,
+          "tier": 3
+        }
+      }
+    },
+    {
+      "id": "creator",
+      "name": "Creator",
+      "section": "Midfielder",
+      "order": 6,
+      "keyAttributes": [
+        "long_shots",
+        "vision",
+        "short_passing",
+        "curve"
+      ],
+      "sigPerkLvl10": {
+        "name": "Grasshopper Passer",
+        "description": "Dinked passes in the opponent's half receive a boost to Ball Control, Short Pass, and Curve"
+      },
+      "sigPerkLvl25": {
+        "name": "Bullseye Passer",
+        "description": "Precision Passes in the middle third receive a boost to Curve, Long Pass, and Short Pass"
+      },
+      "favorablePersonalities": [
+        "Heartbeat",
+        "Virtuoso"
+      ],
+      "recommendedRoles": [
+        "Deep Lying Playmaker",
+        "Inside Forward"
+      ],
+      "height": {
+        "min": 64,
+        "max": 74,
+        "unit": "in"
+      },
+      "weight": {
+        "min": 132,
+        "max": 220,
+        "unit": "lb"
+      },
+      "skillMoves": {
+        "start": 2,
+        "cap": 5
+      },
+      "weakFoot": {
+        "start": 3,
+        "cap": 5
+      },
+      "attributes": {
+        "agility": {
+          "start": 70,
+          "tier": 2
+        },
+        "balance": {
+          "start": 70,
+          "tier": 3
+        },
+        "reactions": {
+          "start": 69,
+          "tier": 2
+        },
+        "ball_control": {
+          "start": 70,
+          "tier": 2
+        },
+        "dribbling": {
+          "start": 65,
+          "tier": 2
+        },
+        "composure": {
+          "start": 66,
+          "tier": 2
+        },
+        "attacking_positioning": {
+          "start": 65,
+          "tier": 2
+        },
+        "finishing": {
+          "start": 65,
+          "tier": 3
+        },
+        "shot_power": {
+          "start": 66,
+          "tier": 2
+        },
+        "long_shots": {
+          "start": 65,
+          "tier": 1
+        },
+        "volleys": {
+          "start": 70,
+          "tier": 2
+        },
+        "penalties": {
+          "start": 67,
+          "tier": 2
+        },
+        "vision": {
+          "start": 70,
+          "tier": 1
+        },
+        "crossing": {
+          "start": 66,
+          "tier": 2
+        },
+        "free_kick_accuracy": {
+          "start": 71,
+          "tier": 2
+        },
+        "short_passing": {
+          "start": 75,
+          "tier": 1
+        },
+        "long_passing": {
+          "start": 71,
+          "tier": 2
+        },
+        "curve": {
+          "start": 65,
+          "tier": 1
+        },
+        "interceptions": {
+          "start": 60,
+          "tier": 3
+        },
+        "heading": {
+          "start": 65,
+          "tier": 3
+        },
+        "defensive_awareness": {
+          "start": 65,
+          "tier": 3
+        },
+        "standing_tackling": {
+          "start": 60,
+          "tier": 3
+        },
+        "slide_tackling": {
+          "start": 61,
+          "tier": 3
+        },
+        "acceleration": {
+          "start": 70,
+          "tier": 3
+        },
+        "sprint_speed": {
+          "start": 75,
+          "tier": 3
+        },
+        "jumping": {
+          "start": 66,
+          "tier": 3
+        },
+        "strength": {
+          "start": 65,
+          "tier": 3
+        },
+        "stamina": {
+          "start": 70,
+          "tier": 3
+        },
+        "aggression": {
+          "start": 66,
+          "tier": 3
+        }
+      }
+    },
+    {
+      "id": "spark",
+      "name": "Spark",
+      "section": "Midfielder",
+      "order": 7,
+      "keyAttributes": [
+        "agility",
+        "ball_control",
+        "dribbling",
+        "acceleration"
+      ],
+      "sigPerkLvl10": {
+        "name": "Bail Out",
+        "description": "Knock-on past an opponent in the attacking wing for a boost to Acceleration, Agility, Ball Control"
+      },
+      "sigPerkLvl25": {
+        "name": "Cut Back Specialist",
+        "description": "Passes after entering the box from the wing receive a boost to Short Pass, Crossing, Vision"
+      },
+      "favorablePersonalities": [
+        "Heartbeat",
+        "Virtuoso"
+      ],
+      "recommendedRoles": [
+        "Playmaker",
+        "Winger"
+      ],
+      "height": {
+        "min": 64,
+        "max": 74,
+        "unit": "in"
+      },
+      "weight": {
+        "min": 132,
+        "max": 220,
+        "unit": "lb"
+      },
+      "skillMoves": {
+        "start": 3,
+        "cap": 5
+      },
+      "weakFoot": {
+        "start": 3,
+        "cap": 5
+      },
+      "attributes": {
+        "agility": {
+          "start": 70,
+          "tier": 1
+        },
+        "balance": {
+          "start": 71,
+          "tier": 2
+        },
+        "reactions": {
+          "start": 70,
+          "tier": 2
+        },
+        "ball_control": {
+          "start": 70,
+          "tier": 1
+        },
+        "dribbling": {
+          "start": 75,
+          "tier": 1
+        },
+        "composure": {
+          "start": 64,
+          "tier": 2
+        },
+        "attacking_positioning": {
+          "start": 65,
+          "tier": 2
+        },
+        "finishing": {
+          "start": 60,
+          "tier": 3
+        },
+        "shot_power": {
+          "start": 70,
+          "tier": 3
+        },
+        "long_shots": {
+          "start": 66,
+          "tier": 3
+        },
+        "volleys": {
+          "start": 65,
+          "tier": 2
+        },
+        "penalties": {
+          "start": 66,
+          "tier": 2
+        },
+        "vision": {
+          "start": 65,
+          "tier": 2
+        },
+        "crossing": {
+          "start": 75,
+          "tier": 2
+        },
+        "free_kick_accuracy": {
+          "start": 70,
+          "tier": 3
+        },
+        "short_passing": {
+          "start": 70,
+          "tier": 2
+        },
+        "long_passing": {
+          "start": 71,
+          "tier": 2
+        },
+        "curve": {
+          "start": 70,
+          "tier": 2
+        },
+        "interceptions": {
+          "start": 55,
+          "tier": 3
+        },
+        "heading": {
+          "start": 64,
+          "tier": 3
+        },
+        "defensive_awareness": {
+          "start": 65,
+          "tier": 3
+        },
+        "standing_tackling": {
+          "start": 60,
+          "tier": 3
+        },
+        "slide_tackling": {
+          "start": 61,
+          "tier": 3
+        },
+        "acceleration": {
+          "start": 75,
+          "tier": 1
+        },
+        "sprint_speed": {
+          "start": 69,
+          "tier": 2
+        },
+        "jumping": {
+          "start": 65,
+          "tier": 3
+        },
+        "strength": {
+          "start": 65,
+          "tier": 3
+        },
+        "stamina": {
+          "start": 69,
+          "tier": 3
+        },
+        "aggression": {
+          "start": 67,
+          "tier": 3
+        }
+      }
+    },
+    {
+      "id": "magician",
+      "name": "Magician",
+      "section": "Forward",
+      "order": 8,
+      "keyAttributes": [
+        "balance",
+        "finishing",
+        "curve",
+        "acceleration"
+      ],
+      "sigPerkLvl10": {
+        "name": "Getaway Driver",
+        "description": "Dribble at full sprint in the opponents half for a short boost to Agility, Balance, Rections"
+      },
+      "sigPerkLvl25": {
+        "name": "Ankle Breaker",
+        "description": "Fake shot to beat an opponent in the attacking third to boost Balance, Ball Control, Dribbling"
+      },
+      "favorablePersonalities": [
+        "Maverick",
+        "Virtuoso"
+      ],
+      "recommendedRoles": [
+        "Target Forward",
+        "Advanced Forward",
+        "Wide Half"
+      ],
+      "height": {
+        "min": 64,
+        "max": 74,
+        "unit": "in"
+      },
+      "weight": {
+        "min": 132,
+        "max": 220,
+        "unit": "lb"
+      },
+      "skillMoves": {
+        "start": 3,
+        "cap": 5
+      },
+      "weakFoot": {
+        "start": 3,
+        "cap": 5
+      },
+      "attributes": {
+        "agility": {
+          "start": 70,
+          "tier": 2
+        },
+        "balance": {
+          "start": 70,
+          "tier": 1
+        },
+        "reactions": {
+          "start": 71,
+          "tier": 2
+        },
+        "ball_control": {
+          "start": 75,
+          "tier": 2
+        },
+        "dribbling": {
+          "start": 75,
+          "tier": 2
+        },
+        "composure": {
+          "start": 65,
+          "tier": 2
+        },
+        "attacking_positioning": {
+          "start": 70,
+          "tier": 2
+        },
+        "finishing": {
+          "start": 70,
+          "tier": 1
+        },
+        "shot_power": {
+          "start": 74,
+          "tier": 2
+        },
+        "long_shots": {
+          "start": 75,
+          "tier": 3
+        },
+        "volleys": {
+          "start": 75,
+          "tier": 2
+        },
+        "penalties": {
+          "start": 70,
+          "tier": 2
+        },
+        "vision": {
+          "start": 75,
+          "tier": 2
+        },
+        "crossing": {
+          "start": 64,
+          "tier": 3
+        },
+        "free_kick_accuracy": {
+          "start": 70,
+          "tier": 3
+        },
+        "short_passing": {
+          "start": 65,
+          "tier": 2
+        },
+        "long_passing": {
+          "start": 61,
+          "tier": 3
+        },
+        "curve": {
+          "start": 74,
+          "tier": 1
+        },
+        "interceptions": {
+          "start": 55,
+          "tier": 3
+        },
+        "heading": {
+          "start": 70,
+          "tier": 3
+        },
+        "defensive_awareness": {
+          "start": 50,
+          "tier": 3
+        },
+        "standing_tackling": {
+          "start": 60,
+          "tier": 3
+        },
+        "slide_tackling": {
+          "start": 60,
+          "tier": 3
+        },
+        "acceleration": {
+          "start": 69,
+          "tier": 1
+        },
+        "sprint_speed": {
+          "start": 70,
+          "tier": 3
+        },
+        "jumping": {
+          "start": 66,
+          "tier": 3
+        },
+        "strength": {
+          "start": 64,
+          "tier": 3
+        },
+        "stamina": {
+          "start": 70,
+          "tier": 2
+        },
+        "aggression": {
+          "start": 68,
+          "tier": 3
+        }
+      }
+    },
+    {
+      "id": "finisher",
+      "name": "Finisher",
+      "section": "Forward",
+      "order": 9,
+      "keyAttributes": [
+        "reactions",
+        "composure",
+        "finishing",
+        "volleys"
+      ],
+      "sigPerkLvl10": {
+        "name": "Fake to Real",
+        "description": "Fake shot in the box to short boost to Shot Power, Finishing, Composure"
+      },
+      "sigPerkLvl25": {
+        "name": "1v1 Master",
+        "description": "When 1v1 with the GK, short boost to Ball Control, Agility, Balance"
+      },
+      "favorablePersonalities": [
+        "Maverick",
+        "Virtuoso"
+      ],
+      "recommendedRoles": [
+        "Poacher",
+        "Advanced Forward"
+      ],
+      "height": {
+        "min": 65,
+        "max": 75,
+        "unit": "in"
+      },
+      "weight": {
+        "min": 132,
+        "max": 220,
+        "unit": "lb"
+      },
+      "skillMoves": {
+        "start": 2,
+        "cap": 5
+      },
+      "weakFoot": {
+        "start": 3,
+        "cap": 5
+      },
+      "attributes": {
+        "agility": {
+          "start": 71,
+          "tier": 2
+        },
+        "balance": {
+          "start": 69,
+          "tier": 2
+        },
+        "reactions": {
+          "start": 70,
+          "tier": 1
+        },
+        "ball_control": {
+          "start": 72,
+          "tier": 2
+        },
+        "dribbling": {
+          "start": 71,
+          "tier": 2
+        },
+        "composure": {
+          "start": 65,
+          "tier": 1
+        },
+        "attacking_positioning": {
+          "start": 71,
+          "tier": 2
+        },
+        "finishing": {
+          "start": 75,
+          "tier": 1
+        },
+        "shot_power": {
+          "start": 70,
+          "tier": 2
+        },
+        "long_shots": {
+          "start": 70,
+          "tier": 3
+        },
+        "volleys": {
+          "start": 75,
+          "tier": 1
+        },
+        "penalties": {
+          "start": 74,
+          "tier": 2
+        },
+        "vision": {
+          "start": 65,
+          "tier": 3
+        },
+        "crossing": {
+          "start": 60,
+          "tier": 3
+        },
+        "free_kick_accuracy": {
+          "start": 70,
+          "tier": 3
+        },
+        "short_passing": {
+          "start": 65,
+          "tier": 2
+        },
+        "long_passing": {
+          "start": 60,
+          "tier": 3
+        },
+        "curve": {
+          "start": 75,
+          "tier": 2
+        },
+        "interceptions": {
+          "start": 55,
+          "tier": 3
+        },
+        "heading": {
+          "start": 70,
+          "tier": 2
+        },
+        "defensive_awareness": {
+          "start": 50,
+          "tier": 3
+        },
+        "standing_tackling": {
+          "start": 60,
+          "tier": 3
+        },
+        "slide_tackling": {
+          "start": 60,
+          "tier": 3
+        },
+        "acceleration": {
+          "start": 70,
+          "tier": 2
+        },
+        "sprint_speed": {
+          "start": 70,
+          "tier": 3
+        },
+        "jumping": {
+          "start": 64,
+          "tier": 3
+        },
+        "strength": {
+          "start": 66,
+          "tier": 2
+        },
+        "stamina": {
+          "start": 71,
+          "tier": 3
+        },
+        "aggression": {
+          "start": 67,
+          "tier": 3
+        }
+      }
+    },
+    {
+      "id": "target",
+      "name": "Target",
+      "section": "Forward",
+      "order": 10,
+      "keyAttributes": [
+        "shot_power",
+        "heading",
+        "jumping",
+        "strength"
+      ],
+      "sigPerkLvl10": {
+        "name": "6th Sense",
+        "description": "Shoot with back to goal in the attacking third to short boost Finishing, Balance, Composure"
+      },
+      "sigPerkLvl25": {
+        "name": "Physical Shooter",
+        "description": "Shield off an opponent, then shoot in the box for a boost to Strength, Shot Power, Balance"
+      },
+      "favorablePersonalities": [
+        "Heartbeat"
+      ],
+      "recommendedRoles": [
+        "False 9",
+        "Classic 10"
+      ],
+      "height": {
+        "min": 70,
+        "max": 77,
+        "unit": "in"
+      },
+      "weight": {
+        "min": 132,
+        "max": 220,
+        "unit": "lb"
+      },
+      "skillMoves": {
+        "start": 2,
+        "cap": 5
+      },
+      "weakFoot": {
+        "start": 2,
+        "cap": 5
+      },
+      "attributes": {
+        "agility": {
+          "start": 70,
+          "tier": 3
+        },
+        "balance": {
+          "start": 70,
+          "tier": 2
+        },
+        "reactions": {
+          "start": 69,
+          "tier": 2
+        },
+        "ball_control": {
+          "start": 71,
+          "tier": 3
+        },
+        "dribbling": {
+          "start": 71,
+          "tier": 3
+        },
+        "composure": {
+          "start": 65,
+          "tier": 2
+        },
+        "attacking_positioning": {
+          "start": 69,
+          "tier": 2
+        },
+        "finishing": {
+          "start": 70,
+          "tier": 2
+        },
+        "shot_power": {
+          "start": 74,
+          "tier": 1
+        },
+        "long_shots": {
+          "start": 70,
+          "tier": 3
+        },
+        "volleys": {
+          "start": 75,
+          "tier": 2
+        },
+        "penalties": {
+          "start": 70,
+          "tier": 2
+        },
+        "vision": {
+          "start": 65,
+          "tier": 3
+        },
+        "crossing": {
+          "start": 60,
+          "tier": 3
+        },
+        "free_kick_accuracy": {
+          "start": 71,
+          "tier": 3
+        },
+        "short_passing": {
+          "start": 65,
+          "tier": 2
+        },
+        "long_passing": {
+          "start": 62,
+          "tier": 3
+        },
+        "curve": {
+          "start": 75,
+          "tier": 3
+        },
+        "interceptions": {
+          "start": 55,
+          "tier": 3
+        },
+        "heading": {
+          "start": 75,
+          "tier": 1
+        },
+        "defensive_awareness": {
+          "start": 50,
+          "tier": 3
+        },
+        "standing_tackling": {
+          "start": 60,
+          "tier": 3
+        },
+        "slide_tackling": {
+          "start": 60,
+          "tier": 3
+        },
+        "acceleration": {
+          "start": 71,
+          "tier": 3
+        },
+        "sprint_speed": {
+          "start": 71,
+          "tier": 3
+        },
+        "jumping": {
+          "start": 70,
+          "tier": 1
+        },
+        "strength": {
+          "start": 70,
+          "tier": 1
+        },
+        "stamina": {
+          "start": 70,
+          "tier": 3
+        },
+        "aggression": {
+          "start": 67,
+          "tier": 2
+        }
+      }
+    }
+  ],
+  "playstyles": [
+    {
+      "id": "first_touch",
+      "name": "First Touch",
+      "type": "Ball Control",
+      "description": "Has reduced error when trapping the ball and is able to transition to dribbling faster with greater control",
+      "availability": {
+        "Defender": "None",
+        "Midfielder": "Maverick 50%",
+        "Forward": "Maverick 25%"
+      }
+    },
+    {
+      "id": "press_proven",
+      "name": "Press Proven",
+      "type": "Ball Control",
+      "description": "Keeps close control of the ball while dribbling at jog speed and can shield the ball more effectively from stronger opponents",
+      "availability": {
+        "Defender": "Virtuoso 25%",
+        "Midfielder": "None",
+        "Forward": "None"
+      }
+    },
+    {
+      "id": "rapid",
+      "name": "Rapid",
+      "type": "Ball Control",
+      "description": "Reaches a higher sprint speed while dribbling and has reduced chance of an error when sprinting or performing knock-ons",
+      "availability": {
+        "Defender": "Heartbeat 50%",
+        "Midfielder": "None",
+        "Forward": "Heartbeat 25%"
+      }
+    },
+    {
+      "id": "technical",
+      "name": "Technical",
+      "type": "Ball Control",
+      "description": "Reaches a higher speed when performing Controlled Sprint and performs wide turns while dribbling with more precision",
+      "availability": {
+        "Defender": "None",
+        "Midfielder": "Maverick 50%",
+        "Forward": "Heartbeat 50%"
+      }
+    },
+    {
+      "id": "trickster",
+      "name": "Trickster",
+      "type": "Ball Control",
+      "description": "Grants the ability to perform unique flick Skill Moves",
+      "availability": {
+        "Defender": "None",
+        "Midfielder": "Maverick 50%",
+        "Forward": "Maverick 50%"
+      }
+    },
+    {
+      "id": "aerial_fortress",
+      "name": "Aerial Fortress",
+      "type": "Defending",
+      "description": "Performs higher jumps and has increased physical presence before and during defensive aerial duels.",
+      "availability": {
+        "Defender": "All",
+        "Midfielder": "None",
+        "Forward": "None"
+      }
+    },
+    {
+      "id": "anticipate",
+      "name": "Anticipate",
+      "type": "Defending",
+      "description": "Improved chances of standing tackle success and grants the ability to stop the ball directly at their feet when performing a standing tackle",
+      "availability": {
+        "Defender": "All",
+        "Midfielder": "None",
+        "Forward": "None"
+      }
+    },
+    {
+      "id": "block",
+      "name": "Block",
+      "type": "Defending",
+      "description": "Increased reach when performing blocks and improved ability to make a successful block",
+      "availability": {
+        "Defender": "Virtuoso 50%",
+        "Midfielder": "None",
+        "Forward": "None"
+      }
+    },
+    {
+      "id": "intercept",
+      "name": "Intercept",
+      "type": "Defending",
+      "description": "Increased reach and improved chances of retaining possession of the ball when performing interceptions.",
+      "availability": {
+        "Defender": "Heartbeat 25%",
+        "Midfielder": "Virtuoso 25%",
+        "Forward": "None"
+      }
+    },
+    {
+      "id": "jockey",
+      "name": "Jockey",
+      "type": "Defending",
+      "description": "Increased max speed of Sprint Jockey and improved transition speed from jockey to sprint.",
+      "availability": {
+        "Defender": "Maverick 25%",
+        "Midfielder": "None",
+        "Forward": "None"
+      }
+    },
+    {
+      "id": "slide_tackle",
+      "name": "Slide Tackle",
+      "type": "Defending",
+      "description": "Grants the ability to stop the ball directly at their feet when performing a slide tackle",
+      "availability": {
+        "Defender": "Maverick 50%",
+        "Midfielder": "Heartbeat 25%",
+        "Forward": "None"
+      }
+    },
+    {
+      "id": "acrobatic",
+      "name": "Acrobatic",
+      "type": "Finishing",
+      "description": "Performs volleys with improved accuracy and has access to acrobatic volley animations.",
+      "availability": {
+        "Defender": "Virtuoso 25%",
+        "Midfielder": "All",
+        "Forward": "Virtuoso 25%"
+      }
+    },
+    {
+      "id": "chip_shot",
+      "name": "Chip Shot",
+      "type": "Finishing",
+      "description": "Performs chip shots faster and with greater accuracy.",
+      "availability": {
+        "Defender": "None",
+        "Midfielder": "None",
+        "Forward": "Heartbeat 25%"
+      }
+    },
+    {
+      "id": "dead_ball",
+      "name": "Dead Ball",
+      "type": "Finishing",
+      "description": "Set pieces are delivered with increased speed, curve, and accuracy. Ball trajectory preview line is longer.",
+      "availability": {
+        "Defender": "None",
+        "Midfielder": "All",
+        "Forward": "All"
+      }
+    },
+    {
+      "id": "finesse_shot",
+      "name": "Finesse Shot",
+      "type": "Finishing",
+      "description": "Performs finesse shots faster with additional curve and improved accuracy.",
+      "availability": {
+        "Defender": "None",
+        "Midfielder": "None",
+        "Forward": "All"
+      }
+    },
+    {
+      "id": "gamechanger",
+      "name": "Gamechanger",
+      "type": "Finishing",
+      "description": "Fancy and Trivela shots are performed with improved accuracy.",
+      "availability": {
+        "Defender": "None",
+        "Midfielder": "Maverick 50%",
+        "Forward": "Maverick 50%"
+      }
+    },
+    {
+      "id": "low_driven_shot",
+      "name": "Low Driven Shot",
+      "type": "Finishing",
+      "description": "Enhances a player's ability to execute low driven shots with increased accuracy, faster ball travel, and quicker shot execution.",
+      "availability": {
+        "Defender": "Virtuoso 50%",
+        "Midfielder": "All",
+        "Forward": "Virtuoso 25%"
+      }
+    },
+    {
+      "id": "power_shot",
+      "name": "Power Shot",
+      "type": "Finishing",
+      "description": "Performs power shots faster and with increased speed",
+      "availability": {
+        "Defender": "None",
+        "Midfielder": "Maverick 25%",
+        "Forward": "Virtuoso 50%"
+      }
+    },
+    {
+      "id": "precision_header",
+      "name": "Precision Header",
+      "type": "Finishing",
+      "description": "Performs headers with increased accuracy and power.",
+      "availability": {
+        "Defender": "All",
+        "Midfielder": "All",
+        "Forward": "None"
+      }
+    },
+    {
+      "id": "incisive_pass",
+      "name": "Incisive Pass",
+      "type": "Passing",
+      "description": "Through passes are more accurate, swerve passes are delivered with more curve, and Precision Passes travel faster to the destination",
+      "availability": {
+        "Defender": "None",
+        "Midfielder": "All",
+        "Forward": "All"
+      }
+    },
+    {
+      "id": "inventive",
+      "name": "Inventive",
+      "type": "Passing",
+      "description": "Fancy and Trivela passes are performed with improved accuracy.",
+      "availability": {
+        "Defender": "Heartbeat 50%",
+        "Midfielder": "Heartbeat 25%",
+        "Forward": "Heartbeat 25%"
+      }
+    },
+    {
+      "id": "long_ball_pass",
+      "name": "Long Ball Pass",
+      "type": "Passing",
+      "description": "Lob and Lofted Through Passes are more accurate, travel faster, and are more difficult to intercept.",
+      "availability": {
+        "Defender": "None",
+        "Midfielder": "All",
+        "Forward": "All"
+      }
+    },
+    {
+      "id": "pinged_pass",
+      "name": "Pinged Pass",
+      "type": "Passing",
+      "description": "Passes travel faster along the ground without impacting the trapping difficulty of the receiver.",
+      "availability": {
+        "Defender": "Heartbeat 50%",
+        "Midfielder": "Virtuoso 25%",
+        "Forward": "Virtuoso 25%"
+      }
+    },
+    {
+      "id": "tiki_taka",
+      "name": "Tiki Taka",
+      "type": "Passing",
+      "description": "Executes difficult first-time Ground Passes with high accuracy, using backheels when contextually appropriate. Short distance Ground Passes are highly accurate.",
+      "availability": {
+        "Defender": "None",
+        "Midfielder": "Heartbeat 50%",
+        "Forward": "Heartbeat 50%"
+      }
+    },
+    {
+      "id": "whipped_pass",
+      "name": "Whipped Pass",
+      "type": "Passing",
+      "description": "All crosses are highly accurate, travel faster, and with more curve",
+      "availability": {
+        "Defender": "Heartbeat 25%",
+        "Midfielder": "Virtuoso 50%",
+        "Forward": "None"
+      }
+    },
+    {
+      "id": "bruiser",
+      "name": "Bruiser",
+      "type": "Physical",
+      "description": "Greater strength when performing physical tackles",
+      "availability": {
+        "Defender": "Virtuoso 50%",
+        "Midfielder": "Virtuoso 50%",
+        "Forward": "Virtuoso 25%"
+      }
+    },
+    {
+      "id": "enforcer",
+      "name": "Enforcer",
+      "type": "Physical",
+      "description": "Performs dribble Shoulder Challenges and Shielding with increased effectiveness",
+      "availability": {
+        "Defender": "Heartbeat 25%",
+        "Midfielder": "Heartbeat 25%",
+        "Forward": "All"
+      }
+    },
+    {
+      "id": "long_throw",
+      "name": "Long Throw",
+      "type": "Physical",
+      "description": "Performs throw-ins with increased power to cover a greater distance",
+      "availability": {
+        "Defender": "All",
+        "Midfielder": "All",
+        "Forward": "None"
+      }
+    },
+    {
+      "id": "quick_step",
+      "name": "Quick Step",
+      "type": "Physical",
+      "description": "Accelerates faster during Explosive Sprint",
+      "availability": {
+        "Defender": "Virtuoso 50%",
+        "Midfielder": "Virtuoso 50%",
+        "Forward": "Virtuoso 50%"
+      }
+    },
+    {
+      "id": "relentless",
+      "name": "Relentless",
+      "type": "Physical",
+      "description": "Reduces fatigue loss during play and increases fatigue recovery during halftime",
+      "availability": {
+        "Defender": "All",
+        "Midfielder": "None",
+        "Forward": "Virtuoso 50%"
+      }
+    }
+  ],
+  "specialists": [
+    {
+      "id": "progressor",
+      "archetype": "progressor",
+      "archetypeName": "Progressor",
+      "name": "Progressor+",
+      "playerExample": "Fernando Hierro",
+      "perk": {
+        "name": "Wall Bounce",
+        "description": "Intercept in the def half for a short boost to Balance, Curve, Short Pass"
+      },
+      "requirements": [
+        {
+          "attribute": "composure",
+          "value": 90,
+          "raw": "Comp 90"
+        },
+        {
+          "attribute": "long_passing",
+          "value": 90,
+          "raw": "Long Pass 90"
+        },
+        {
+          "attribute": "standing_tackling",
+          "value": 92,
+          "raw": "Stand Tackle 92"
+        }
+      ]
+    },
+    {
+      "id": "pioneer",
+      "archetype": "progressor",
+      "archetypeName": "Progressor",
+      "name": "Pioneer",
+      "playerExample": "Franz Beckenbauer",
+      "perk": {
+        "name": "Unexpected Forward",
+        "description": "Dribble into the att third for a short boost to Ball Control, Composure, Dribbling"
+      },
+      "requirements": [
+        {
+          "attribute": "dribbling",
+          "value": 92,
+          "raw": "Dribbling 92"
+        },
+        {
+          "attribute": "short_passing",
+          "value": 90,
+          "raw": "Short Pass 90"
+        },
+        {
+          "attribute": "defensive_awareness",
+          "value": 90,
+          "raw": "Def Aware 90"
+        }
+      ]
+    },
+    {
+      "id": "janitor",
+      "archetype": "progressor",
+      "archetypeName": "Progressor",
+      "name": "Janitor",
+      "playerExample": "Rio Ferdinand",
+      "perk": {
+        "name": "Last Player Back",
+        "description": "Be the last player back in the def half for a boost to acceleration, sliding tackle, and stand tackle"
+      },
+      "requirements": [
+        {
+          "attribute": "acceleration",
+          "value": 92,
+          "raw": "Accel 92"
+        },
+        {
+          "attribute": "agility",
+          "value": 90,
+          "raw": "Agility 90"
+        },
+        {
+          "attribute": "slide_tackling",
+          "value": 90,
+          "raw": "Sliding Tackle 90"
+        }
+      ]
+    },
+    {
+      "id": "boss",
+      "archetype": "boss",
+      "archetypeName": "Boss",
+      "name": "Boss+",
+      "playerExample": "Nemanja Vidic",
+      "perk": {
+        "name": "Physical Tackle Specialist",
+        "description": "Physical Tackle in the def third for a short boost to strength, vision, and aggression"
+      },
+      "requirements": [
+        {
+          "attribute": "strength",
+          "value": 90,
+          "raw": "Strength 90"
+        },
+        {
+          "attribute": "aggression",
+          "value": 90,
+          "raw": "Aggression 90"
+        },
+        {
+          "attribute": "slide_tackling",
+          "value": 92,
+          "raw": "Sliding Tackle 92"
+        }
+      ]
+    },
+    {
+      "id": "enforcer",
+      "archetype": "boss",
+      "archetypeName": "Boss",
+      "name": "Enforcer",
+      "playerExample": "Patrick Vieira",
+      "perk": {
+        "name": "Old School",
+        "description": "Successful Slide Tackle in the middle third for a short boost to composure, slide tackle, and aggression"
+      },
+      "requirements": [
+        {
+          "attribute": "vision",
+          "value": 90,
+          "raw": "Vision 90"
+        },
+        {
+          "attribute": "ball_control",
+          "value": 90,
+          "raw": "Ball Control 90"
+        },
+        {
+          "attribute": "short_passing",
+          "value": 92,
+          "raw": "Short Passing 92"
+        }
+      ]
+    },
+    {
+      "id": "capitano",
+      "archetype": "boss",
+      "archetypeName": "Boss",
+      "name": "Capitano",
+      "playerExample": "Paolo Maldini",
+      "perk": {
+        "name": "Sweeper",
+        "description": "Be the last player back in the def half for a boost to Def Aware, Balance, and Interceptions"
+      },
+      "requirements": [
+        {
+          "attribute": "sprint_speed",
+          "value": 92,
+          "raw": "Sprint Speed 92"
+        },
+        {
+          "attribute": "defensive_awareness",
+          "value": 90,
+          "raw": "Def Aware 90"
+        },
+        {
+          "attribute": "slide_tackling",
+          "value": 90,
+          "raw": "Sliding Tackle 90"
+        }
+      ]
+    },
+    {
+      "id": "engine",
+      "archetype": "engine",
+      "archetypeName": "Engine",
+      "name": "Engine+",
+      "playerExample": "Park Ji-Sung",
+      "perk": {
+        "name": "Raider",
+        "description": "Enter the opponent's box from the middle for a short boost to Finishing, Shot Power, and Reactions"
+      },
+      "requirements": [
+        {
+          "attribute": "stamina",
+          "value": 92,
+          "raw": "Stamina 92"
+        },
+        {
+          "attribute": "short_passing",
+          "value": 90,
+          "raw": "Short Pass 90"
+        },
+        {
+          "attribute": "standing_tackling",
+          "value": 90,
+          "raw": "Standing Tackle 90"
+        }
+      ]
+    },
+    {
+      "id": "everywhere",
+      "archetype": "engine",
+      "archetypeName": "Engine",
+      "name": "Everywhere",
+      "playerExample": "Javier Zanetti",
+      "perk": {
+        "name": "Give and GOOO",
+        "description": "Do a pass and go in the middle third for short boost to Dribbling, Sprint Speed, and Agility"
+      },
+      "requirements": [
+        {
+          "attribute": "aggression",
+          "value": 90,
+          "raw": "Aggression 90"
+        },
+        {
+          "attribute": "vision",
+          "value": 92,
+          "raw": "Vision 92"
+        },
+        {
+          "attribute": "short_passing",
+          "value": 90,
+          "raw": "Short Passing 90"
+        }
+      ]
+    },
+    {
+      "id": "gadget",
+      "archetype": "engine",
+      "archetypeName": "Engine",
+      "name": "Gadget",
+      "playerExample": "Marcelo",
+      "perk": {
+        "name": "Workhorse",
+        "description": "Get a boost to Strength, Aggression, Stand Tackle when your team loses the ball in the middle third"
+      },
+      "requirements": [
+        {
+          "attribute": "agility",
+          "value": 90,
+          "raw": "Agility 90"
+        },
+        {
+          "attribute": "balance",
+          "value": 92,
+          "raw": "Balance 92"
+        },
+        {
+          "attribute": "dribbling",
+          "value": 90,
+          "raw": "Dribbling 90"
+        }
+      ]
+    },
+    {
+      "id": "marauder",
+      "archetype": "marauder",
+      "archetypeName": "Marauder",
+      "name": "Marauder+",
+      "playerExample": "Cafu",
+      "perk": {
+        "name": "On the Move",
+        "description": "Do a Pass and Go in the def half for a short boost to balance, acceleration, and reactions"
+      },
+      "requirements": [
+        {
+          "attribute": "sprint_speed",
+          "value": 90,
+          "raw": "Sprint 90"
+        },
+        {
+          "attribute": "stamina",
+          "value": 90,
+          "raw": "Stamina 90"
+        },
+        {
+          "attribute": "crossing",
+          "value": 92,
+          "raw": "Crossing 92"
+        }
+      ]
+    },
+    {
+      "id": "speedster",
+      "archetype": "marauder",
+      "archetypeName": "Marauder",
+      "name": "Speedster",
+      "playerExample": "Lilian Thuram",
+      "perk": {
+        "name": "Wing burner",
+        "description": "Knock-on past an opponent in the att wing to boost Accel, Agility, and Sprint Speed"
+      },
+      "requirements": [
+        {
+          "attribute": "sprint_speed",
+          "value": 92,
+          "raw": "Sprint 92"
+        },
+        {
+          "attribute": "attacking_positioning",
+          "value": 90,
+          "raw": "Att Pos 90"
+        },
+        {
+          "attribute": "curve",
+          "value": 90,
+          "raw": "Curve 90"
+        }
+      ]
+    },
+    {
+      "id": "athlete",
+      "archetype": "marauder",
+      "archetypeName": "Marauder",
+      "name": "Athlete",
+      "playerExample": "Roberto Carlos",
+      "perk": {
+        "name": "Wide Recovery",
+        "description": "Team loses ball while you are in the def wing, get a boost to Balance, Sprint Speed, and Ball Control"
+      },
+      "requirements": [
+        {
+          "attribute": "strength",
+          "value": 92,
+          "raw": "Strength 92"
+        },
+        {
+          "attribute": "aggression",
+          "value": 90,
+          "raw": "Aggression 90"
+        },
+        {
+          "attribute": "defensive_awareness",
+          "value": 90,
+          "raw": "Def Aware 90"
+        }
+      ]
+    },
+    {
+      "id": "recycler",
+      "archetype": "recycler",
+      "archetypeName": "Recycler",
+      "name": "Recycler+",
+      "playerExample": "Michael Essien",
+      "perk": {
+        "name": "Recycler+",
+        "description": "First-time driven passes in the def half receive a boost to Short Pass, Vision, Long Pass"
+      },
+      "requirements": [
+        {
+          "attribute": "interceptions",
+          "value": 92,
+          "raw": "Interceptions 92"
+        },
+        {
+          "attribute": "defensive_awareness",
+          "value": 90,
+          "raw": "Def Aware 90"
+        },
+        {
+          "attribute": "long_shots",
+          "value": 90,
+          "raw": "Long Shots 90"
+        }
+      ]
+    },
+    {
+      "id": "driver",
+      "archetype": "recycler",
+      "archetypeName": "Recycler",
+      "name": "Driver",
+      "playerExample": "Yaya Toure",
+      "perk": {
+        "name": "Heart",
+        "description": "Successful Stand Tackle in the def half boosts Aggression, Strength, Acceleration"
+      },
+      "requirements": [
+        {
+          "attribute": "sprint_speed",
+          "value": 90,
+          "raw": "Sprint Speed 90"
+        },
+        {
+          "attribute": "strength",
+          "value": 90,
+          "raw": "Strength 90"
+        },
+        {
+          "attribute": "composure",
+          "value": 92,
+          "raw": "Composure 92"
+        }
+      ]
+    },
+    {
+      "id": "thief",
+      "archetype": "recycler",
+      "archetypeName": "Recycler",
+      "name": "Thief",
+      "playerExample": "Claude Makelele",
+      "perk": {
+        "name": "Quick Fix",
+        "description": "Get a boost to Acceleration, Stand Tackle, Strength when your team loses the ball in the middle third"
+      },
+      "requirements": [
+        {
+          "attribute": "interceptions",
+          "value": 90,
+          "raw": "Interceptions 90"
+        },
+        {
+          "attribute": "defensive_awareness",
+          "value": 90,
+          "raw": "Def Aware 90"
+        },
+        {
+          "attribute": "standing_tackling",
+          "value": 92,
+          "raw": "Stand Tackle 92"
+        }
+      ]
+    },
+    {
+      "id": "maestro",
+      "archetype": "maestro",
+      "archetypeName": "Maestro",
+      "name": "Maestro+",
+      "playerExample": "Toni Kroos",
+      "perk": {
+        "name": "Turn Over Specialist",
+        "description": "Successful Stand Tackle in the def half for a boost to Short Pass, Long Pass, Vision"
+      },
+      "requirements": [
+        {
+          "attribute": "vision",
+          "value": 92,
+          "raw": "Vision 92"
+        },
+        {
+          "attribute": "long_passing",
+          "value": 90,
+          "raw": "Long Pass 90"
+        },
+        {
+          "attribute": "long_shots",
+          "value": 90,
+          "raw": "Long Shots 90"
+        }
+      ]
+    },
+    {
+      "id": "crasher",
+      "archetype": "maestro",
+      "archetypeName": "Maestro",
+      "name": "Crasher",
+      "playerExample": "Frank Lampard",
+      "perk": {
+        "name": "Box Crash",
+        "description": "Enter the opponent's box from the middle for a short boost to Finishing, Composure, Vision"
+      },
+      "requirements": [
+        {
+          "attribute": "finishing",
+          "value": 90,
+          "raw": "Finishing 90"
+        },
+        {
+          "attribute": "heading",
+          "value": 90,
+          "raw": "Heading Accuracy 90"
+        },
+        {
+          "attribute": "volleys",
+          "value": 92,
+          "raw": "Volleys 92"
+        }
+      ]
+    },
+    {
+      "id": "heartbeat",
+      "archetype": "maestro",
+      "archetypeName": "Maestro",
+      "name": "Heartbeat",
+      "playerExample": "Pavel Nedved",
+      "perk": {
+        "name": "Foot in and Run",
+        "description": "Successful Strong Stand Tackle in the def half for a boost to Acceleration, Reactions, Stamina"
+      },
+      "requirements": [
+        {
+          "attribute": "stamina",
+          "value": 90,
+          "raw": "Stamina 90"
+        },
+        {
+          "attribute": "aggression",
+          "value": 90,
+          "raw": "Aggression 90"
+        },
+        {
+          "attribute": "standing_tackling",
+          "value": 90,
+          "raw": "Standing Tackle 90"
+        }
+      ]
+    },
+    {
+      "id": "creator",
+      "archetype": "creator",
+      "archetypeName": "Creator",
+      "name": "Creator+",
+      "playerExample": "Andres Iniesta",
+      "perk": {
+        "name": "Assistant",
+        "description": "Through passes in the opponent's half boost Finishing, Balance, Ball Control for your teammate"
+      },
+      "requirements": [
+        {
+          "attribute": "vision",
+          "value": 92,
+          "raw": "Vision 92"
+        },
+        {
+          "attribute": "short_passing",
+          "value": 90,
+          "raw": "Short Pass 90"
+        },
+        {
+          "attribute": "long_shots",
+          "value": 90,
+          "raw": "Long Shots 90"
+        }
+      ]
+    },
+    {
+      "id": "architect",
+      "archetype": "creator",
+      "archetypeName": "Creator",
+      "name": "Architect",
+      "playerExample": "David Beckham",
+      "perk": {
+        "name": "Air Mail",
+        "description": "Crosses from the attacking wings receive a boost to Curve, Long Pass, and Crossing"
+      },
+      "requirements": [
+        {
+          "attribute": "crossing",
+          "value": 92,
+          "raw": "Crossing 92"
+        },
+        {
+          "attribute": "free_kick_accuracy",
+          "value": 90,
+          "raw": "FK Accuracy 90"
+        },
+        {
+          "attribute": "curve",
+          "value": 90,
+          "raw": "Curve 90"
+        }
+      ]
+    },
+    {
+      "id": "sniper",
+      "archetype": "creator",
+      "archetypeName": "Creator",
+      "name": "Sniper",
+      "playerExample": "Zinedine Zidane",
+      "perk": {
+        "name": "Solo Shooter",
+        "description": "Shots after dribbling into the box from the middle receive a boost to Finishing, Shot Power, Reactions"
+      },
+      "requirements": [
+        {
+          "attribute": "shot_power",
+          "value": 92,
+          "raw": "Shot Power 92"
+        },
+        {
+          "attribute": "long_shots",
+          "value": 90,
+          "raw": "Long Shots 90"
+        },
+        {
+          "attribute": "volleys",
+          "value": 90,
+          "raw": "Volleys 90"
+        }
+      ]
+    },
+    {
+      "id": "spark",
+      "archetype": "spark",
+      "archetypeName": "Spark",
+      "name": "Spark+",
+      "playerExample": "Luis Figo",
+      "perk": {
+        "name": "Twinkle Toes",
+        "description": "Skill move past an opponent on the attacking wing to boost Agility, Acceleration, and Sprint Speed"
+      },
+      "requirements": [
+        {
+          "attribute": "agility",
+          "value": 90,
+          "raw": "Agility 90"
+        },
+        {
+          "attribute": "ball_control",
+          "value": 92,
+          "raw": "Ball Control 92"
+        },
+        {
+          "attribute": "dribbling",
+          "value": 90,
+          "raw": "Dribbling 90"
+        }
+      ]
+    },
+    {
+      "id": "joker",
+      "archetype": "spark",
+      "archetypeName": "Spark",
+      "name": "Joker",
+      "playerExample": "Eden Hazard",
+      "perk": {
+        "name": "Selfless",
+        "description": "Skill move past an opponenet in the opponent's half to boost Short Pass, Curve, and Composure"
+      },
+      "requirements": [
+        {
+          "attribute": "reactions",
+          "value": 90,
+          "raw": "Reactions 90"
+        },
+        {
+          "attribute": "attacking_positioning",
+          "value": 90,
+          "raw": "Attacking Positioning 90"
+        },
+        {
+          "attribute": "vision",
+          "value": 90,
+          "raw": "Vision 90"
+        }
+      ]
+    },
+    {
+      "id": "ace",
+      "archetype": "spark",
+      "archetypeName": "Spark",
+      "name": "Ace",
+      "playerExample": "Jay-Jay Okocha",
+      "perk": {
+        "name": "Stunning Shooter",
+        "description": "Skill move past an opponent in the attacking third to boost Curve, Finishing, Shot Power"
+      },
+      "requirements": [
+        {
+          "attribute": "finishing",
+          "value": 92,
+          "raw": "Finishing 92"
+        },
+        {
+          "attribute": "heading",
+          "value": 90,
+          "raw": "Heading Accuracy 90"
+        },
+        {
+          "attribute": "volleys",
+          "value": 90,
+          "raw": "Volleys 90"
+        }
+      ]
+    },
+    {
+      "id": "magician",
+      "archetype": "magician",
+      "archetypeName": "Magician",
+      "name": "Magician+",
+      "playerExample": "Ronaldinho",
+      "perk": {
+        "name": "One, Two",
+        "description": "Do a Pass and Go in the opponent's half for a short boost to Acceleration, Ball Control, Balance"
+      },
+      "requirements": [
+        {
+          "attribute": "acceleration",
+          "value": 92,
+          "raw": "Acceleration 92"
+        },
+        {
+          "attribute": "balance",
+          "value": 90,
+          "raw": "Balance 90"
+        },
+        {
+          "attribute": "finishing",
+          "value": 90,
+          "raw": "Finishing 90"
+        }
+      ]
+    },
+    {
+      "id": "hotshot",
+      "archetype": "magician",
+      "archetypeName": "Magician",
+      "name": "Hotshot",
+      "playerExample": "Thierry Henry",
+      "perk": {
+        "name": "Cut and Shoot",
+        "description": "Shoot after entering the box from the wing for a short boost to Finishing, Curve, Shot Power"
+      },
+      "requirements": [
+        {
+          "attribute": "finishing",
+          "value": 90,
+          "raw": "Finishing 90"
+        },
+        {
+          "attribute": "long_shots",
+          "value": 90,
+          "raw": "Long Shots 90"
+        },
+        {
+          "attribute": "curve",
+          "value": 92,
+          "raw": "Curve 92"
+        }
+      ]
+    },
+    {
+      "id": "invader",
+      "archetype": "magician",
+      "archetypeName": "Magician",
+      "name": "Invader",
+      "playerExample": "Mia Hamm",
+      "perk": {
+        "name": "Silver Platter",
+        "description": "Give your teammate a short boost to Composure, Finishing, Ball Control when receiving a pass in the box"
+      },
+      "requirements": [
+        {
+          "attribute": "attacking_positioning",
+          "value": 90,
+          "raw": "Attacking Position 90"
+        },
+        {
+          "attribute": "vision",
+          "value": 90,
+          "raw": "Vision 90"
+        },
+        {
+          "attribute": "short_passing",
+          "value": 92,
+          "raw": "Short Passing 92"
+        }
+      ]
+    },
+    {
+      "id": "finisher",
+      "archetype": "finisher",
+      "archetypeName": "Finisher",
+      "name": "Finisher+",
+      "playerExample": "Alex Morgan",
+      "perk": {
+        "name": "No Look Finisher",
+        "description": "Shoot with back to goal in the box to short boost Shot Power, Finishing, Balance"
+      },
+      "requirements": [
+        {
+          "attribute": "composure",
+          "value": 92,
+          "raw": "Composure 92"
+        },
+        {
+          "attribute": "finishing",
+          "value": 90,
+          "raw": "Finishing 90"
+        },
+        {
+          "attribute": "volleys",
+          "value": 90,
+          "raw": "Volleys 90"
+        }
+      ]
+    },
+    {
+      "id": "presser",
+      "archetype": "finisher",
+      "archetypeName": "Finisher",
+      "name": "Presser",
+      "playerExample": "Carlos Tevez",
+      "perk": {
+        "name": "Turnover Finisher",
+        "description": "Win possession in the attacking third to short boost Finishing, Composure, Curve"
+      },
+      "requirements": [
+        {
+          "attribute": "stamina",
+          "value": 92,
+          "raw": "Stamina 92"
+        },
+        {
+          "attribute": "aggression",
+          "value": 90,
+          "raw": "Aggression 90"
+        },
+        {
+          "attribute": "defensive_awareness",
+          "value": 90,
+          "raw": "Defensive Awareness 90"
+        }
+      ]
+    },
+    {
+      "id": "hunter",
+      "archetype": "finisher",
+      "archetypeName": "Finisher",
+      "name": "Hunter",
+      "playerExample": "Birgit Prinz",
+      "perk": {
+        "name": "First Time Finisher",
+        "description": "Take a first time shot in the box to gain a short boost to Shot Power, Balance, Composure"
+      },
+      "requirements": [
+        {
+          "attribute": "reactions",
+          "value": 90,
+          "raw": "Reactions 90"
+        },
+        {
+          "attribute": "shot_power",
+          "value": 92,
+          "raw": "Shot Power 92"
+        },
+        {
+          "attribute": "volleys",
+          "value": 90,
+          "raw": "Volleys 90"
+        }
+      ]
+    },
+    {
+      "id": "target",
+      "archetype": "target",
+      "archetypeName": "Target",
+      "name": "Target+",
+      "playerExample": "Zlatan Ibrahimovic",
+      "perk": {
+        "name": "Line Breaker",
+        "description": "Receive a line-breaking pass in the attacking third for a boost to Dribbling, Balance, Composure"
+      },
+      "requirements": [
+        {
+          "attribute": "strength",
+          "value": 92,
+          "raw": "Strength 92"
+        },
+        {
+          "attribute": "heading",
+          "value": 90,
+          "raw": "Heading Accuracy 90"
+        },
+        {
+          "attribute": "shot_power",
+          "value": 90,
+          "raw": "Shot Power 90"
+        }
+      ]
+    },
+    {
+      "id": "roamer",
+      "archetype": "target",
+      "archetypeName": "Target",
+      "name": "Roamer",
+      "playerExample": "Francesco Totti",
+      "perk": {
+        "name": "Blind Passer",
+        "description": "Pass with back to goal in the attacking third for short boost to Finishing, Balance, Composure"
+      },
+      "requirements": [
+        {
+          "attribute": "vision",
+          "value": 90,
+          "raw": "Vision 90"
+        },
+        {
+          "attribute": "long_passing",
+          "value": 90,
+          "raw": "Long Passing 90"
+        },
+        {
+          "attribute": "short_passing",
+          "value": 92,
+          "raw": "Short Passing 92"
+        }
+      ]
+    },
+    {
+      "id": "runner",
+      "archetype": "target",
+      "archetypeName": "Target",
+      "name": "Runner",
+      "playerExample": "Ronaldo",
+      "perk": {
+        "name": "High Speed Shooter",
+        "description": "Shoot while at full sprint to boost Shot Power, Strength, Aggression"
+      },
+      "requirements": [
+        {
+          "attribute": "acceleration",
+          "value": 90,
+          "raw": "Acceleration 90"
+        },
+        {
+          "attribute": "sprint_speed",
+          "value": 92,
+          "raw": "Sprint Speed 92"
+        },
+        {
+          "attribute": "attacking_positioning",
+          "value": 90,
+          "raw": "Attacking Positioning 90"
+        }
+      ]
+    }
+  ]
+}
