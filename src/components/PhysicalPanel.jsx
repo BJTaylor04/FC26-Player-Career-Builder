@@ -7,20 +7,20 @@ function feetInches(heightIn) {
 function Stepper({ label, value, min, max, unit, display, onAdjust }) {
   return (
     <div className="flex items-center gap-2">
-      <span className="text-sm font-medium text-slate-700">{label}</span>
+      <span className="text-sm font-medium text-neutral-300">{label}</span>
       <button
         type="button"
-        className="h-7 w-7 rounded border border-slate-300 bg-white text-sm font-semibold leading-none text-slate-700 disabled:opacity-40"
+        className="h-7 w-7 rounded border border-neutral-700 bg-neutral-800 text-sm font-semibold leading-none text-neutral-200 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-400 disabled:opacity-40"
         onClick={() => onAdjust(-1)}
         disabled={value <= min}
         aria-label={`Decrease ${label}`}
       >
         −
       </button>
-      <span className="w-28 text-center text-sm text-slate-800">{display ?? `${value} ${unit}`}</span>
+      <span className="w-28 text-center text-sm text-neutral-100">{display ?? `${value} ${unit}`}</span>
       <button
         type="button"
-        className="h-7 w-7 rounded border border-slate-300 bg-white text-sm font-semibold leading-none text-slate-700 disabled:opacity-40"
+        className="h-7 w-7 rounded border border-neutral-700 bg-neutral-800 text-sm font-semibold leading-none text-neutral-200 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-400 disabled:opacity-40"
         onClick={() => onAdjust(1)}
         disabled={value >= max}
         aria-label={`Increase ${label}`}

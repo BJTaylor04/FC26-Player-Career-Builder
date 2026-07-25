@@ -1,15 +1,17 @@
 const ITEMS = [
-  { swatch: 'bg-green-50 border-green-300', label: 'Tier 1 — key attribute (cheapest)' },
-  { swatch: 'bg-yellow-50 border-yellow-300', label: 'Tier 2' },
-  { swatch: 'bg-red-50 border-red-300', label: 'Tier 3 (most expensive)' },
+  { tag: 'T1', badge: 'border-emerald-500 text-emerald-400', label: 'key attribute (cheapest)' },
+  { tag: 'T2', badge: 'border-amber-500 text-amber-400', label: 'tier 2' },
+  { tag: 'T3', badge: 'border-rose-500 text-rose-400', label: 'tier 3 (most expensive)' },
 ]
 
 export default function TierLegend() {
   return (
-    <div className="flex flex-wrap gap-4 text-xs text-slate-600">
+    <div className="flex flex-wrap gap-4 text-xs text-neutral-400">
       {ITEMS.map((item) => (
-        <span key={item.label} className="flex items-center gap-1.5">
-          <span className={`inline-block h-3 w-3 rounded border ${item.swatch}`} />
+        <span key={item.tag} className="flex items-center gap-1.5">
+          <span className={`rounded border bg-neutral-900 px-1 text-[10px] font-bold ${item.badge}`}>
+            {item.tag}
+          </span>
           {item.label}
         </span>
       ))}

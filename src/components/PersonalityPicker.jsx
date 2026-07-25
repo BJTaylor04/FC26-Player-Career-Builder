@@ -2,10 +2,10 @@ import fc26Data from '../../data/fc26-data.json'
 
 function PersonalitySelect({ label, value, otherValue, onChange }) {
   return (
-    <label className="flex items-center gap-2 text-sm font-medium text-slate-700">
+    <label className="flex items-center gap-2 text-sm font-medium text-neutral-300">
       {label}
       <select
-        className="rounded border border-slate-300 bg-white px-2 py-1.5 text-sm"
+        className="rounded border border-neutral-700 bg-neutral-800 px-2 py-1.5 text-sm text-neutral-100 focus-visible:outline focus-visible:outline-2 focus-visible:outline-blue-400"
         value={value ?? ''}
         onChange={(event) => onChange(event.target.value || null)}
       >
@@ -36,7 +36,7 @@ export default function PersonalityPicker({ archetype, personality50, personalit
         onChange={(value) => onChange('25', value)}
       />
       {archetype.favorablePersonalities.length > 0 && (
-        <span className="rounded bg-slate-100 px-2 py-1 text-xs text-slate-600">
+        <span className="rounded bg-neutral-800 px-2 py-1 text-xs text-neutral-400">
           Favorable: {archetype.favorablePersonalities.join(', ')}
         </span>
       )}

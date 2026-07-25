@@ -1,6 +1,6 @@
-# FC 26 Clubs Build Planner
+# FC 26 Player Career Build Planner
 
-A static single-page web app for planning an EA FC 26 Clubs player build: pick an archetype
+A static single-page web app for planning an EA FC 26 Player Career build: pick an archetype
 and personalities, spend Attribute Points (AP) on attributes, skill moves, and weak foot,
 choose playstyles and a specialist perk, and export the result as a PNG.
 

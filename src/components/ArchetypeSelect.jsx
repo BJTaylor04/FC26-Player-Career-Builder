@@ -28,10 +28,10 @@ export default function ArchetypeSelect({ archetypeId, onChange }) {
   }
 
   return (
-    <label className="flex items-center gap-2 text-sm font-medium text-slate-700">
-      Archetype
+    <label className="flex items-center gap-2 text-sm font-medium text-neutral-300">
+      <span className="sr-only">Archetype</span>
       <select
-        className="rounded border border-slate-300 bg-white px-2 py-1.5 text-sm"
+        className="rounded border border-neutral-700 bg-neutral-800 px-2 py-1.5 text-sm text-neutral-100 focus-visible:outline focus-visible:outline-2 focus-visible:outline-blue-400"
         value={archetypeId}
         onChange={handleChange}
       >

@@ -10,16 +10,27 @@ const DEFAULT_WEIGHT_LB = 165
 const archetypesById = Object.fromEntries(fc26Data.archetypes.map((a) => [a.id, a]))
 const playstylesById = Object.fromEntries(fc26Data.playstyles.map((p) => [p.id, p]))
 
+// Personalities default to the archetype's favorites so the playstyle panel is useful
+// immediately. When only one favorite is recorded, the second slot doesn't matter (per the
+// owner) — any other personality is picked deterministically to fill it.
+function defaultPersonalities(archetype) {
+  const [first, second] = archetype.favorablePersonalities
+  if (first && second) return [first, second]
+  if (first) return [first, fc26Data.personalities.find((p) => p !== first)]
+  return [fc26Data.personalities[0], fc26Data.personalities[1]]
+}
+
 function createBuildForArchetype(archetypeId) {
   const archetype = archetypesById[archetypeId]
   const attributes = Object.fromEntries(
     Object.entries(archetype.attributes).map(([id, { start }]) => [id, start])
   )
+  const [personality50, personality25] = defaultPersonalities(archetype)
 
   return {
     archetypeId,
-    personality50: null,
-    personality25: null,
+    personality50,
+    personality25,
     attributes,
     heightIn: archetype.height.min,
     weightLb: DEFAULT_WEIGHT_LB,
@@ -73,22 +84,16 @@ export function useBuild() {
     setBuild(createBuildForArchetype(archetypeId))
   }
 
+  // Same reset as changing archetype, but for the current one — clears all spent AP and
+  // selections back to the archetype's starting point.
+  function resetBuild() {
+    setBuild((prev) => createBuildForArchetype(prev.archetypeId))
+  }
+
   function setAttribute(attributeId, rawValue) {
     setBuild((prev) => {
       const { start } = archetypesById[prev.archetypeId].attributes[attributeId]
-      const clamped = Math.min(99, Math.max(start, Math.round(rawValue)))
-      if (clamped === prev.attributes[attributeId]) return prev
-      return { ...prev, attributes: { ...prev.attributes, [attributeId]: clamped } }
-    })
-  }
-
-  // Delta-based so rapid clicks each read the latest state instead of a stale
-  // closed-over value — a fixed-value onChange would drop clicks that land
-  // before the prior render commits.
-  function adjustAttribute(attributeId, delta) {
-    setBuild((prev) => {
-      const { start } = archetypesById[prev.archetypeId].attributes[attributeId]
-      const clamped = Math.min(99, Math.max(start, prev.attributes[attributeId] + delta))
+      const clamped = Math.min(fc26Data.meta.attributeMax, Math.max(start, Math.round(rawValue)))
       if (clamped === prev.attributes[attributeId]) return prev
       return { ...prev, attributes: { ...prev.attributes, [attributeId]: clamped } }
     })
@@ -192,8 +197,8 @@ export function useBuild() {
     build,
     archetype,
     setArchetype,
+    resetBuild,
     setAttribute,
-    adjustAttribute,
     setPersonality,
     togglePlaystyle,
     setSpecialist,
